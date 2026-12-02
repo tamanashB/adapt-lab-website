@@ -20,7 +20,7 @@ Born and raised in Calcutta, Tamanash attended graduate school at Indiana Univer
 
 ### Suzie B (she/her)
 
-*Remote Emotional Support Agent*
+*Emotional Support Agent*
 
 Born and raised in South Dakota, Suzie is our beloved red-legged Silky Terrier. She is particularly fond of bananas, watermelons, and snuggles.
 
