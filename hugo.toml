@@ -80,3 +80,6 @@ paginate = 10
   apple_touch_icon = "apple-touch-icon.png"
   safari_pinned_tab = "favicon.svg"
   css = ["css/custom.css"]
+
+[outputs]
+home = ["HTML", "JSON"]
