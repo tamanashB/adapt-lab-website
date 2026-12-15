@@ -5,6 +5,7 @@ theme = "PaperMod"
 paginate = 10
 
 [params]
+  googleFontsLink = "https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700&display=swap"
   author = "Tamanash Bhattacharya"
   description = "We study adaptive dynamics across pathogen-host interaction networks at WashU."
   ShowReadingTime = false
