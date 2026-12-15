@@ -84,6 +84,3 @@ paginate = 10
 
 [outputs]
 home = ["HTML", "JSON"]
-
-[params]
-  googleFontsLink = "https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700&display=swap"
