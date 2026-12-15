@@ -10,6 +10,7 @@ In our lab, we believe that pushing the boundaries of knowledge requires bold in
 - Treat all lab members with respect and kindness
 - Be honest and rigorous in your science
 - Take responsibility of your research
+- Shared lab duties are as important as your research
 - Communicate openly and early if something isn't working, scientifically or personally
 - Take care of shared spaces and equipments
 - Attend and contribute to lab meetings
@@ -39,9 +40,9 @@ We follow the guidelines of the National Institutes of Health for authorship. Co
 
 ### Data and Code
 
-- All raw data must be stored and backed up according to lab protocols
+- All raw data must be stored and backed up to the lab server regularly
 - Code used in publications must be deposited in a public repository
-- Lab notebooks (physical or electronic) must be kept up to date
+- Lab notebooks must be kept up to date
 
 ### Mental Health and Wellbeing
 
