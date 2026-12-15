@@ -32,15 +32,15 @@ Our lab is soon to be up and running at WashU, and we are excited to build a tea
 
 ### Prospective Postdoctoral Researchers
 
-We welcome inquiries from highly motivated individuals who are excited about exploring the biology of viral host adaptation using computational biology, functional genomics and proteomics. Please send an email with your CV, a summary of your research background, and what you hope to accomplish during your postdoc.
+We welcome inquiries from highly motivated individuals who are excited about exploring the biology of viral host adaptation using computational biology, functional genomics and proteomics. Please reach out via email with a CV, why you are interested in the lab, and what you hope to accomplish during your postdoc.
 
 ### Prospective Graduate Students
 
 If you are interested in joining the lab as a Ph.D. student, please reach out before or after applying to the [Division of Biology & Biomedical Sciences Graduate Program at Washington University in St. Louis](https://dbbs.wustl.edu). Send an email with your CV and a brief description of your research interests and why our work excites you.
 
-### Undergraduate Researchers
+### Undergraduate Researchers and Research Technicians
 
-We welcome inquiries from motivated undergraduates and post-bacs who want hands-on research experience. Working in a laboratory is rewarding but time-intensive. To maximize the learning experience, students are expected to dedicate at least **10 hours per week** to research. If you have the time and are interested in our research, please send us a brief email introducing yourself and describing your interest in the lab. 
+We welcome inquiries from motivated undergraduates and post-bacs who are considering graduate or med school in 1-2 years and want hands-on research experience. Working in a laboratory is rewarding but time-intensive. To maximize the learning experience, undergrads are expected to dedicate at least **10 hours per week** to research. If you have the time and are interested in our research, please send us a brief email introducing yourself and describing your interest in the lab. 
 
 ---
 
