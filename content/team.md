@@ -44,4 +44,4 @@ We welcome inquiries from motivated undergraduates and post-bacs who are conside
 
 ---
 
-*Get in touch at tamanash.bhattacharya@gmail.com — we look forward to hearing from you!*
+*Get in touch at tamanash@wustl.edu — we look forward to hearing from you!*
