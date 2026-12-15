@@ -1,0 +1,53 @@
+{{- define "main" }}
+<article class="post-single">
+  <header class="post-header">
+    <h1 class="post-title">{{ .Title }}</h1>
+  </header>
+  
+  <div class="search-container" style="margin-bottom: 2rem;">
+    <input 
+      type="text" 
+      id="pubSearch" 
+      placeholder="Search publications by title, author, or year..." 
+      style="width: 100%; padding: 0.75rem; font-size: 1rem; border: 1px solid #ccc; border-radius: 4px;"
+    />
+  </div>
+
+  <div class="post-content">
+    {{- .Content }}
+  </div>
+</article>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const searchInput = document.getElementById('pubSearch');
+  const content = document.querySelector('.post-content');
+  
+  searchInput.addEventListener('keyup', function() {
+    const query = searchInput.value.toLowerCase();
+    const sections = content.querySelectorAll('h3');
+    
+    sections.forEach(section => {
+      let parent = section.nextElementSibling;
+      let isMatch = false;
+      let elementsToToggle = [section];
+      
+      // Check all elements until next h3
+      while (parent && parent.tagName !== 'H3') {
+        elementsToToggle.push(parent);
+        
+        if (parent.textContent.toLowerCase().includes(query)) {
+          isMatch = true;
+        }
+        parent = parent.nextElementSibling;
+      }
+      
+      // Show/hide matching publications and their year header
+      elementsToToggle.forEach(el => {
+        el.style.display = (query === '' || isMatch) ? '' : 'none';
+      });
+    });
+  });
+});
+</script>
+{{- end }}
