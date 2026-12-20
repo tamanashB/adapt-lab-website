@@ -52,15 +52,15 @@ h1 a, h2 a, h3 a, h4 a, h5 a, h6 a {
 
 body, main, h1, h2, h3, h4, h5, h6, a, p {
   font-family: 'Crimson Text', serif !important;
-  font-weight: 250;
+  font-weight: 300;
 }
 
 h1, h2, h3, h4, h5, h6 {
-  font-weight: 400 !important;
+  font-weight: 500 !important;
 }
 
 strong, b {
-  font-weight: 550 !important;
+  font-weight: 650 !important;
 }
 
 @media (max-width: 768px) {
