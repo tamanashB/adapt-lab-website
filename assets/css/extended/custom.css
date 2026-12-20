@@ -44,23 +44,23 @@ h1 a, h2 a, h3 a, h4 a, h5 a, h6 a {
   display: none !important;
 }
 
-@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Newsreader:wght@400;600;700&display=swap');
 
 :root {
-  --font-primary: 'JetBrains Mono', monospace;
+  --font-primary: 'Newsreader', serif;
 }
 
 body, main, h1, h2, h3, h4, h5, h6, a, p {
-  font-family: 'JetBrains Mono', monospace !important;
-  font-weight: 300;
+  font-family: 'Newsreader', serif !important;
+  font-weight: 400;
 }
 
 h1, h2, h3, h4, h5, h6 {
-  font-weight: 450 !important;
+  font-weight: 600 !important;
 }
 
 strong, b {
-  font-weight: 550 !important;
+  font-weight: 700 !important;
 }
 
 @media (max-width: 768px) {
