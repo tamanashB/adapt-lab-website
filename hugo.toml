@@ -7,7 +7,7 @@ paginate = 10
 [params]
   googleFontsLink = "https://fonts.googleapis.com/css2?family=Inconsolata:wght@400;700&display=swap"
   author = "Tamanash Bhattacharya"
-  description = "We study adaptive dynamics across pathogen-host interaction networks at WashU."
+  description = "We study adaptive dynamics across pathogen-host interaction networks."
   ShowReadingTime = false
   ShowShareButtons = false
   ShowPostNavLinks = true
