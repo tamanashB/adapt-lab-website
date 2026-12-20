@@ -26,18 +26,36 @@ document.addEventListener('DOMContentLoaded', function() {
   searchInput.addEventListener('keyup', function() {
     const query = searchInput.value.toLowerCase();
     
-    // Get all paragraphs in the content
+    // Get all paragraphs and headings
     const paragraphs = content.querySelectorAll('p');
+    const headings = content.querySelectorAll('h3');
     
+    // First, hide/show all paragraphs
     paragraphs.forEach(para => {
       const text = para.textContent.toLowerCase();
       
-      // Show paragraph if it matches the query, or if query is empty
       if (query === '' || text.includes(query)) {
         para.style.display = '';
       } else {
         para.style.display = 'none';
       }
+    });
+    
+    // Then, hide year headings if they have no visible publications
+    headings.forEach(heading => {
+      let hasVisibleChild = false;
+      let currentElement = heading.nextElementSibling;
+      
+      // Check if any paragraph after this heading (until next h3) is visible
+      while (currentElement && currentElement.tagName !== 'H3') {
+        if (currentElement.tagName === 'P' && currentElement.style.display !== 'none') {
+          hasVisibleChild = true;
+          break;
+        }
+        currentElement = currentElement.nextElementSibling;
+      }
+      
+      heading.style.display = hasVisibleChild || query === '' ? '' : 'none';
     });
   });
 });
