@@ -1,6 +1,6 @@
 baseURL = "https://tamanashb.github.io/adapt-lab-website/"
 languageCode = "en-us"
-title = "The Bhattacharya Lab"
+title = "Bhattacharya Lab at WashU"
 theme = "PaperMod"
 paginate = 10
 
