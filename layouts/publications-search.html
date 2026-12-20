@@ -8,7 +8,7 @@
     <input 
       type="text" 
       id="pubSearch" 
-      placeholder="Search publications by title, author, or year..." 
+      placeholder="Search publications by title or author..." 
       style="width: 100%; padding: 0.75rem; font-size: 1rem; border: 1px solid #ccc; border-radius: 4px;"
     />
   </div>
@@ -28,26 +28,19 @@ document.addEventListener('DOMContentLoaded', function() {
     const sections = content.querySelectorAll('h3');
     
     sections.forEach(section => {
-      let parent = section.nextElementSibling;
-      let isMatch = false;
+      let shouldShow = query === '';
       let elementsToToggle = [section];
+      let currentElement = section.nextElementSibling;
       
-      // Check all elements until next h3
-      while (parent && parent.tagName !== 'H3') {
-        elementsToToggle.push(parent);
-        
-        if (parent.textContent.toLowerCase().includes(query)) {
-          isMatch = true;
-        }
-        parent = parent.nextElementSibling;
+      // Collect all elements until next h3
+      while (currentElement && currentElement.tagName !== 'H3') {
+        elementsToToggle.push(currentElement);
+        currentElement = currentElement.nextElementSibling;
       }
       
-      // Show/hide matching publications and their year header
-      elementsToToggle.forEach(el => {
-        el.style.display = (query === '' || isMatch) ? '' : 'none';
-      });
-    });
-  });
-});
-</script>
-{{- end }}
+      // Check only the first element (which has title and authors)
+      if (elementsToToggle.length > 1) {
+        const firstParagraph = elementsToToggle[1].textContent.toLowerCase();
+        // Search in everything before the journal name (usually before "***" or at start)
+        if (firstParagraph.includes(query)) {
+          shouldShow = true;
