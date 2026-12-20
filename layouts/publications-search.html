@@ -5,33 +5,19 @@ document.addEventListener('DOMContentLoaded', function() {
   
   searchInput.addEventListener('keyup', function() {
     const query = searchInput.value.toLowerCase();
-    const sections = content.querySelectorAll('h3');
     
-    sections.forEach(section => {
-      let shouldShow = query === '';
-      let elementsToToggle = [section];
-      let currentElement = section.nextElementSibling;
+    // Get all paragraphs in the content
+    const paragraphs = content.querySelectorAll('p');
+    
+    paragraphs.forEach(para => {
+      const text = para.textContent.toLowerCase();
       
-      // Collect elements until next h3
-      while (currentElement && currentElement.tagName !== 'H3') {
-        elementsToToggle.push(currentElement);
-        
-        // Only search in the FIRST paragraph (title + authors)
-        if (currentElement.tagName === 'P' && elementsToToggle.length === 2) {
-          const text = currentElement.textContent.toLowerCase();
-          // Search only before the journal info (before the last " — ")
-          const beforeJournal = text.split(' — ')[0];
-          if (beforeJournal.includes(query)) {
-            shouldShow = true;
-          }
-        }
-        
-        currentElement = currentElement.nextElementSibling;
+      // Show paragraph if it matches the query, or if query is empty
+      if (query === '' || text.includes(query)) {
+        para.style.display = '';
+      } else {
+        para.style.display = 'none';
       }
-      
-      elementsToToggle.forEach(el => {
-        el.style.display = shouldShow ? '' : 'none';
-      });
     });
   });
 });
