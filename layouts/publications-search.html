@@ -32,17 +32,23 @@ document.addEventListener('DOMContentLoaded', function() {
       let elementsToToggle = [section];
       let currentElement = section.nextElementSibling;
       
-      // Collect all elements until next h3
       while (currentElement && currentElement.tagName !== 'H3') {
         elementsToToggle.push(currentElement);
         currentElement = currentElement.nextElementSibling;
       }
       
-      // Check only the first element (which has title and authors)
       if (elementsToToggle.length > 1) {
         const firstParagraph = elementsToToggle[1].textContent.toLowerCase();
-        // Search in everything before the journal name (usually before "***" or at start)
         if (firstParagraph.includes(query)) {
           shouldShow = true;
+        }
+      }
+      
+      elementsToToggle.forEach(el => {
+        el.style.display = shouldShow ? '' : 'none';
+      });
+    });
+  });
+});
 </script>
 {{- end }}
