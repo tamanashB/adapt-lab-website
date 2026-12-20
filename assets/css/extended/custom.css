@@ -1,5 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Cutive+Mono&display=swap');
-
 .logo a {
   font-size: 1.6em !important;
   font-weight: bold;
@@ -46,21 +44,23 @@ h1 a, h2 a, h3 a, h4 a, h5 a, h6 a {
   display: none !important;
 }
 
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
 :root {
-  --font-primary: 'Cutive Mono', monospace;
+  --font-primary: 'Inter', sans-serif;
 }
 
 body, main, h1, h2, h3, h4, h5, h6, a, p {
-  font-family: var(--font-primary)!important;
-  font-weight: 300;
+  font-family: 'Inter', sans-serif !important;
+  font-weight: 400;
 }
 
 h1, h2, h3, h4, h5, h6 {
-  font-weight: 350;
+  font-weight: 600 !important;
 }
 
 strong, b {
-  font-weight: 400;
+  font-weight: 700 !important;
 }
 
 @media (max-width: 768px) {
