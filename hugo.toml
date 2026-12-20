@@ -1,12 +1,12 @@
 baseURL = "https://tamanashb.github.io/adapt-lab-website/"
 languageCode = "en-us"
-title = "Bhattacharya Lab @ WashU"
+title = "The Bhattacharya Lab"
 theme = "PaperMod"
 paginate = 10
 
 [params]
   author = "Tamanash Bhattacharya"
-  description = "Studying adaptive dynamics across pathogen-host interaction networks."
+  description = ""
   ShowReadingTime = false
   ShowShareButtons = false
   ShowPostNavLinks = true
