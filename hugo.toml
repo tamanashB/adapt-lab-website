@@ -44,7 +44,7 @@ paginate = 10
 
 [[params.socialIcons]]
   name = "email"
-  url = "mailto:tamanash@email.wustl.edu"
+  url = "mailto:tamanash@wustl.edu"
 
 [[menu.main]]
   name = "Research"
