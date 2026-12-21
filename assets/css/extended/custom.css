@@ -84,3 +84,17 @@ strong, b {
     font-size: 0.95em !important;
   }
 }
+.img-small {
+  width: 300px;
+  height: auto;
+}
+
+.img-medium {
+  width: 600px;
+  height: auto;
+}
+
+.img-large {
+  width: 100%;
+  height: auto;
+}
