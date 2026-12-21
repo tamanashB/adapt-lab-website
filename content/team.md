@@ -15,7 +15,6 @@ Born and raised in Calcutta, Tamanash attended graduate school at Indiana Univer
 [Email](mailto:tamanash@wustl.edu) | [Google Scholar](https://scholar.google.com/citations?user=cMWTTUkAAAAJ&hl=en) | [GitHub](https://github.com/tamanashB) | [Bluesky](https://bsky.app/profile/tamanash.bsky.app)
 
 ---
-
 ## Join Us
 
 Our lab is soon to be up and running at WashU, and we are excited to build a team of curious, motivated scientists who want to ask overarching questions about arbovirus evolution and host-pathogen interactions. We are actively looking for enthusiastic people to join us at all career stages.
@@ -32,8 +31,8 @@ If you are interested in joining the lab as a Ph.D. student, please reach out be
 
 We welcome inquiries from motivated undergraduates and post-bacs who are considering graduate or med school in 1-2 years and want hands-on research experience. Working in a laboratory is rewarding but time-intensive. To maximize the learning experience, undergrads are expected to dedicate at least **10 hours per week** to research. If you have the time and are interested in our research, please send us a brief email introducing yourself and describing your interest in the lab. 
 
+Get in touch at tamanash@wustl.edu — we look forward to hearing from you!
 ---
-
 ## Honorary Member
 
 ![Lab illustration](https://tamanashb.github.io/adapt-lab-website/images/suzie.png)
@@ -44,5 +43,3 @@ We welcome inquiries from motivated undergraduates and post-bacs who are conside
 
 Born and raised in South Dakota, Suzie is our beloved red-legged Silky Terrier. She is particularly fond of bananas, watermelons, and snuggles.
 ---
-
-*Get in touch at tamanash@wustl.edu — we look forward to hearing from you!*
