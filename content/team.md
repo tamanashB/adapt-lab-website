@@ -32,7 +32,6 @@ We welcome inquiries from motivated undergraduates and post-bacs who are conside
 
 Get in touch at tamanash@wustl.edu — we look forward to hearing from you!
 
----
 ## Honorary Member
 
 ![Lab illustration](https://tamanashb.github.io/adapt-lab-website/images/suzie.png)
