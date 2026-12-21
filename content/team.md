@@ -14,16 +14,6 @@ Born and raised in Calcutta, Tamanash attended graduate school at Indiana Univer
 
 [Email](mailto:tamanash@wustl.edu) | [Google Scholar](https://scholar.google.com/citations?user=cMWTTUkAAAAJ&hl=en) | [GitHub](https://github.com/tamanashB) | [Bluesky](https://bsky.app/profile/tamanash.bsky.app)
 
-## Honorary Member
-
-![Lab illustration](https://tamanashb.github.io/adapt-lab-website/images/suzie.png)
-
-### Suzie B (she/her)
-
-*Emotional Support Agent*
-
-Born and raised in South Dakota, Suzie is our beloved red-legged Silky Terrier. She is particularly fond of bananas, watermelons, and snuggles.
-
 ---
 
 ## Join Us
@@ -42,6 +32,17 @@ If you are interested in joining the lab as a Ph.D. student, please reach out be
 
 We welcome inquiries from motivated undergraduates and post-bacs who are considering graduate or med school in 1-2 years and want hands-on research experience. Working in a laboratory is rewarding but time-intensive. To maximize the learning experience, undergrads are expected to dedicate at least **10 hours per week** to research. If you have the time and are interested in our research, please send us a brief email introducing yourself and describing your interest in the lab. 
 
+---
+
+## Honorary Member
+
+![Lab illustration](https://tamanashb.github.io/adapt-lab-website/images/suzie.png)
+
+### Suzie B (she/her)
+
+*Emotional Support Agent*
+
+Born and raised in South Dakota, Suzie is our beloved red-legged Silky Terrier. She is particularly fond of bananas, watermelons, and snuggles.
 ---
 
 *Get in touch at tamanash@wustl.edu — we look forward to hearing from you!*
