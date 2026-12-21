@@ -63,6 +63,11 @@ strong, b {
   font-weight: 700 !important;
 }
 
+p {
+  text-align: justify;
+  hyphens: auto;  /* Adds hyphenation for better spacing */
+  word-spacing: normal;
+}
 @media (max-width: 768px) {
   body, main, p {
     font-size: 0.9rem;
