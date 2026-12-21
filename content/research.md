@@ -12,9 +12,9 @@ How do such viruses overcome these challenges? Do different virus families conve
 
 ### Alphavirus Evolution and Host Switching
 
-<img src="https://tamanashb.github.io/adapt-lab-website/images/selection.png" alt="Description" class="img-large">
-
 Alphaviruses are our primary model system. Using deep mutational scanning and experimental evolution approaches, we map how viral genomes adapt to replicate in arthropod vectors (like mosquitoes) and vertebrate hosts. We track adaptive signatures across the viral transmission chain to understand which mutations confer advantage in specific ecological contexts.
+
+<img src="https://tamanashb.github.io/adapt-lab-website/images/selection.png" alt="Description" class="img-large">
 
 **Approaches**
 
@@ -25,9 +25,9 @@ Alphaviruses are our primary model system. Using deep mutational scanning and ex
 
 ### Systems Approaches to Understanding Virus-Host Interactions
 
-<img src="https://tamanashb.github.io/adapt-lab-website/images/landscape_temperature.png" alt="Description" class="img-large">
-
 We ask how variant genomes rewire host cellular networks to facilitate infection. To understand virus-host coevolution more broadly, we use DMS-informed comparative proteomics to map virus-host protein interaction networks and identify host factors shaping viral evolution. A key focus is alphavirus nsP3, a nonstructural protein with strong adaptive signatures that influence host tropism, virulence, and fundamental aspects of replication.
+
+<img src="https://tamanashb.github.io/adapt-lab-website/images/landscape_temperature.png" alt="Description" class="img-large">
 
 **Approaches**
 
@@ -38,7 +38,7 @@ We ask how variant genomes rewire host cellular networks to facilitate infection
 
 ### Uncovering Shared Principles
 
-<img src="https://tamanashb.github.io/adapt-lab-website/images/tree_host.png" alt="Description" class="img-large">
-
 Do virus families sharing ecological niches (vector &#8594; vertebrate &#8594; vector) converge on similar molecular strategies? What are the molecular "rules" of host-switching, and do they apply beyond arboviruses to others that jump between hosts? Identifying these "rules" provides a predictive framework to understand future zoonotic emergence and pandemic risk.
+
+<img src="https://tamanashb.github.io/adapt-lab-website/images/tree_host.png" alt="Description" class="img-large">
 
