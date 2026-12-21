@@ -1,6 +1,6 @@
 ## Lab Philosophy
 
-"Somewhere, something incredible is waiting to be known." – Carl Sagan
+*"Somewhere, something incredible is waiting to be known." – Carl Sagan*
 
 In our lab, we believe that pushing the boundaries of knowledge requires bold inquiry. We are committed to building a vibrant lab culture that is inclusive, collaborative, and supportive. We believe that good science requires a safe and supportive environment where everyone feels comfortable asking questions, making mistakes, and sharing ideas without fear of judgment.
 
