@@ -85,12 +85,12 @@ strong, b {
   }
 }
 .img-small {
-  width: 300px;
+  width: 50%;
   height: auto;
 }
 
 .img-medium {
-  width: 600px;
+  width: 75%;
   height: auto;
 }
 
