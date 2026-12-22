@@ -37,8 +37,10 @@ We welcome inquiries from motivated undergraduates and post-baccalaureate studen
 
 ### Suzie B (she/her)
 
-*Emotional Support Agent*
+<details>
+<summary><strong>Tamanash Bhattacharya</strong> - Emotional Support Agent</summary>
 
-Born and raised in South Dakota, Suzie is our beloved red-legged Silky Terrier. She is particularly fond of bananas, watermelons, and snuggles.
+Born and raised in South Dakota, Suzie is particularly fond of bananas, watermelons, and snuggles.
 
+<details>
 ---
