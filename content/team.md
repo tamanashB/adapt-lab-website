@@ -38,6 +38,7 @@ We welcome inquiries from motivated undergraduates and post-baccalaureate studen
 <details>
 <summary><strong>Suzie C</strong> - Emotional Support Agent</summary>
 
+
 Born and raised in South Dakota, Suzie is particularly fond of bananas, watermelons, and snuggles.
 
 <details>
