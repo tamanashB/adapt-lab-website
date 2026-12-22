@@ -106,23 +106,12 @@ p {
 details {
   margin: 1rem 0;
   padding: 1rem;
-  background: #f9f9f9;
-  border: 1px solid #ddd;
-  border-radius: 4px;
-  cursor: pointer;
+  background: #fafafa;
+  border-left: 4px solid #8b6f47;
+  border-radius: 2px;
 }
 
 details summary {
   font-weight: bold;
   color: #333;
-  outline: none;
-}
-
-details summary:hover {
-  color: #666;
-}
-
-details p {
-  margin-top: 1rem;
-  margin-bottom: 0;
 }
