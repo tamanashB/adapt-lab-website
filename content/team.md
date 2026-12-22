@@ -13,6 +13,8 @@ title:
 
 Born and raised in Calcutta, Tamanash attended graduate school at Indiana University (Hoo Hoo Hoo Hoosiers!) in the labs of **Richard Hardy** and **Irene Newton**, where he studied how the bacterial endosymbiont *Wolbachia pipientis*—a staple member of arthropod microbiota—protects insects against RNA viruses. He later moved to Seattle to join **Harmit Malik's** lab at Fred Hutch, where he explored a fundamental question: How do viruses maintain transmission across host species that diverged 700 million years ago? Tamanash discovered viral strategies for overcoming temperature- and innate immunity-driven constraints. He hopes to uncover universal principles and molecular "rules" of multi-host adaptation. Outside the lab, Tamanash enjoys spicy Szechuan Chinese cuisine, tales of cosmic horror, and spending cherished time with family and friends.
 
+</details>
+
 ## Join Us
 
 Our lab is soon to be up and running at WashU, and we are excited to build a team of curious, motivated scientists who want to ask overarching questions about arbovirus evolution and host-pathogen interactions. We are actively looking for enthusiastic people to join us at all career stages. Get in touch at tamanash@wustl.edu — we look forward to hearing from you!
