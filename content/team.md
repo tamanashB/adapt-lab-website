@@ -10,7 +10,7 @@ title:
 
 *Assistant Professor of Molecular Microbiology*
 
-Born and raised in Calcutta, Tamanash attended graduate school at Indiana University (Hoo Hoo Hoo Hoosiers!) in the labs of **Richard Hardy** and **Irene Newton**, studying how the bacterial endosymbiont *Wolbachia pipientis*, a staple member of arthropod microbiota, protects insects against RNA viruses. He then moved to Seattle to join **Harmit Malik's** lab at Fred Hutch, where he set out to answer a fundamental question - how do viruses maintain transmission across host species that diverged 700 million years ago? Tamanash discovered viral strategies of overcoming temperature- and innate immunity- driven constraints. His aim is to understand universal principles and molecular "rules" of multi-host adaptation. Outside the lab, Tamanash enjoys spicy Szechuan Chinese cuisine, tales of cosmic horror, and cherished times with family and friends.
+Born and raised in Calcutta, Tamanash attended graduate school at Indiana University (Hoo Hoo Hoo Hoosiers!) in the labs of **Richard Hardy** and **Irene Newton**, where he studied how the bacterial endosymbiont *Wolbachia pipientis*—a staple member of arthropod microbiota—protects insects against RNA viruses. He later moved to Seattle to join **Harmit Malik's** lab at Fred Hutch, where he explored a fundamental question: How do viruses maintain transmission across host species that diverged 700 million years ago? Tamanash discovered viral strategies for overcoming temperature- and innate immunity-driven constraints. He hopes to uncover universal principles and molecular "rules" of multi-host adaptation. Outside the lab, Tamanash enjoys spicy Szechuan Chinese cuisine, tales of cosmic horror, and spending cherished time with family and friends.
 
 [Email](mailto:tamanash@wustl.edu) | [Google Scholar](https://scholar.google.com/citations?user=cMWTTUkAAAAJ&hl=en) | [GitHub](https://github.com/tamanashB) | [Bluesky](https://bsky.app/profile/tamanash.bsky.app)
 
@@ -20,15 +20,15 @@ Our lab is soon to be up and running at WashU, and we are excited to build a tea
 
 ### Prospective Postdoctoral Researchers
 
-We welcome inquiries from highly motivated individuals who are excited about exploring the biology of viral host adaptation using computational biology, functional genomics and proteomics. Please reach out via email with a CV, why you are interested in the lab, and what you hope to accomplish during your postdoc.
+We’d love to hear from highly motivated individuals interested in exploring the biology of viral host adaptation through computational biology, functional genomics, and proteomics. Please email us your CV, a brief note about what draws you to the lab, and what you hope to accomplish during your postdoc.
 
 ### Prospective Graduate Students
 
-If you are interested in joining the lab as a Ph.D. student, please reach out before or after applying to the [Division of Biology & Biomedical Sciences Graduate Program at Washington University in St. Louis](https://dbbs.wustl.edu). Send an email with your CV and a brief description of your research interests and why our work excites you.
+If you’re interested in joining the lab as a Ph.D. student, we’d be delighted to hear from you—whether before or after you apply to the [Division of Biology & Biomedical Sciences Graduate Program at Washington University in St. Louis] (https://dbbs.wustl.edu). Please email us your CV, along with a brief description of your research interests and what excites you about our work.
 
 ### Undergraduate Researchers and Research Technicians
 
-We welcome inquiries from motivated undergraduates and post-bacs who are considering graduate or med school in 1-2 years and want hands-on research experience. Working in a laboratory is rewarding but time-intensive. To maximize the learning experience, undergrads are expected to dedicate at least **10 hours per week** to research. If you have the time and are interested in our research, please send us a brief email introducing yourself and describing your interest in the lab. 
+We welcome inquiries from motivated undergraduates and post-baccalaureate students who are considering graduate or medical school in the next 1-2 years and are looking for hands-on research experience. Laboratory work can be rewarding, though it does require a meaningful time commitment. To make the most of the experience, undergraduates are expected to dedicate at least **10 hours per week** to research. If you have the time and are interested in our work, we’d love to hear from you. Please send us a brief email introducing yourself and sharing what interests you about the lab. 
 
 Get in touch at tamanash@wustl.edu — we look forward to hearing from you!
 
