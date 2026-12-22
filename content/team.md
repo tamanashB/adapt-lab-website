@@ -6,13 +6,14 @@ title:
 
 ![Lab illustration](https://tamanashb.github.io/adapt-lab-website/images/bhattacharya.png)
 
-### Tamanash Bhattacharya, Ph.D. (he/him)
+<details>
+<summary><strong>Tamanash Bhattacharya</strong> - Principal Investigator</summary>
 
-*Assistant Professor of Molecular Microbiology*
+[Email](mailto:tamanash@wustl.edu) | [Google Scholar](https://scholar.google.com/citations?user=cMWTTUkAAAAJ&hl=en) | [GitHub](https://github.com/tamanashB) | [Bluesky](https://bsky.app/profile/tamanash.bsky.app)
 
 Born and raised in Calcutta, Tamanash attended graduate school at Indiana University (Hoo Hoo Hoo Hoosiers!) in the labs of **Richard Hardy** and **Irene Newton**, where he studied how the bacterial endosymbiont *Wolbachia pipientis*—a staple member of arthropod microbiota—protects insects against RNA viruses. He later moved to Seattle to join **Harmit Malik's** lab at Fred Hutch, where he explored a fundamental question: How do viruses maintain transmission across host species that diverged 700 million years ago? Tamanash discovered viral strategies for overcoming temperature- and innate immunity-driven constraints. He hopes to uncover universal principles and molecular "rules" of multi-host adaptation. Outside the lab, Tamanash enjoys spicy Szechuan Chinese cuisine, tales of cosmic horror, and spending cherished time with family and friends.
 
-[Email](mailto:tamanash@wustl.edu) | [Google Scholar](https://scholar.google.com/citations?user=cMWTTUkAAAAJ&hl=en) | [GitHub](https://github.com/tamanashB) | [Bluesky](https://bsky.app/profile/tamanash.bsky.app)
+</details>
 
 ## Join Us
 
