@@ -2,8 +2,6 @@
 title:
 ---
 
-## Get in Touch
-
 We are located at The Steven & Susan Lipstein BJC Institute of Health (BJCIH), 425 South Euclid Avenue, St. Louis, MO, USA.
 
 ![Lab illustration](https://tamanashb.github.io/adapt-lab-website/images/BJCIH.jpg)
