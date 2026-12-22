@@ -12,7 +12,9 @@ Our lab will soon be up and running, and we’re excited to bring together a tea
 If you’re a prospective postdoc, graduate student, or research staff member, we invite you to explore our [Research](https://tamanashb.github.io/adapt-lab-website/research/), [Publications](https://tamanashb.github.io/adapt-lab-website/publications/), and [Team](https://tamanashb.github.io/adapt-lab-website/team/) pages to learn more about our research interests and how to apply.
 
 Email: tamanash@wustl.edu
+
 Office Phone: TBD
+
 Lab Phone: TBD
 
 ---
