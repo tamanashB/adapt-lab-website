@@ -6,7 +6,7 @@ title:
 
 Some viruses, such as arboviruses, face a unique evolutionary challenge: they must replicate in organisms from two distinct host phyla, arthropods and chordates, which diverged more than 700 million years ago. Each host environment imposes competing selective pressures, including differences in temperature, immune responses, and cellular co-factors.
 
-How do viruses overcome these challenges, and do different virus families find similar solutions? These questions inspire our research. We explore viral evolution through functional genomics, bringing together experimental and computational approaches to uncover how viruses adapt to diverse host environments.
+How do viruses overcome these challenges, and do different virus families find similar solutions? These fundamental questions inspire our research. We explore viral evolution through functional genomics, bringing together experimental and computational approaches to uncover how viruses adapt to diverse host environments.
 
 ## Research Areas
 
