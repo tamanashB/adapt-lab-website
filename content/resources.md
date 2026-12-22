@@ -2,51 +2,53 @@
 
 *"Somewhere, something incredible is waiting to be known." – Carl Sagan*
 
-In our lab, we believe that pushing the boundaries of knowledge requires bold inquiry. We are committed to building a vibrant lab culture that is inclusive, collaborative, and supportive. We believe that good science requires a safe and supportive environment where everyone feels comfortable asking questions, making mistakes, and sharing ideas without fear of judgment.
+In our lab, we believe that expanding the boundaries of knowledge starts with curiosity and bold questions. We’re dedicated to creating a vibrant, inclusive, and collaborative culture where everyone feels supported. Great science thrives in a safe environment where people can comfortably ask questions, learn from mistakes, and share ideas without fear of judgment.
 
 ### Expectations
 
 **Everyone in the Lab**
-- Treat all lab members with respect and kindness
-- Be honest and rigorous in your science
-- Take responsibility of your research
-- Shared lab duties are as important as your research
-- Communicate openly and early if something isn't working, scientifically or personally
-- Take care of shared spaces and equipments
-- Attend and contribute to lab meetings
-- Respect each other's time and personal boundaries
-- Celebrate each other's successes
+
+- Treat all lab members with respect and kindness.
+- Be honest and thorough in your scientific work.
+- Take ownership of your research.
+- Remember that shared lab duties are just as important as your research.
+- Communicate openly and early when something isn't working, whether scientifically or personally.
+- Help keep shared spaces and equipment in good condition.
+- Attend and contribute to lab meetings.
+- Respect one another’s time and personal boundaries.
+- Celebrate each other's successes.
 
 **The PI's Commitment to You**
-- Provide mentorship tailored to your career goals
-- Give timely feedback on manuscripts, proposals, and presentations
-- Advocate for your success inside and outside the lab
-- Maintain an open door policy
+
+- Offer mentorship tailored to your career goals
+- Provide timely, thoughtful feedback on manuscripts, proposals, and presentations
+- Champion your success, both inside and outside the lab
+- Keep an open-door policy
 - Respect your time and personal boundaries
 
 ### Working Hours
 
-Lab members must manage their time effectively and meet their scientific goals. We expect everyone to be present for scheduled lab meetings, seminars, and collaborative commitments. Science is a marathon, not a sprint. Therefore, sustainable work habits are encouraged.
+Lab members are encouraged to manage their time thoughtfully while working toward their scientific goals. We ask everyone to attend scheduled lab meetings, seminars, and collaborative commitments. Science is a marathon, not a sprint, so building sustainable work habits is important.
 
 ### Meetings
 
-- **Lab meetings** — weekly, all lab members present their work on a rotating basis
-- **One-on-ones** — regular individual meetings with the PI to discuss progress, challenges, and career development
-- **Journal club** — rotating discussion of recent papers relevant to the lab's interests
+- **Lab meeting** — Each week, lab members take turns sharing their work.
+- **One-on-one meeting** — Meet regularly with the PI to talk through progress, challenges, and career development.
+- **Journal club** — Take turns discussing recent papers that connect with the lab's interests.
 
 ### Authorship and Credit
 
-We follow the guidelines of the National Institutes of Health for authorship. Contributions to a project will be discussed openly and early. We are committed to giving appropriate credit to everyone involved in a project.
+We follow the National Institutes of Health guidelines for authorship and are committed to recognizing everyone’s contributions. We’ll discuss project contributions openly and early, so everyone involved receives appropriate credit.
 
 ### Data and Code
 
-- All raw data must be stored and backed up to the lab server regularly
-- Code used in publications must be deposited in a public repository
-- Lab notebooks must be kept up to date
+- Please store all raw data on the lab server and back it up regularly.
+- Please deposit code used in publications in a public repository.
+- Please keep lab notebooks up to date.
 
 ### Mental Health and Wellbeing
 
-Graduate school and postdoctoral training can be stressful. Please never hesitate to reach out to the PI or a trusted colleague if you are struggling. Your wellbeing is a priority. WashU offers a range of mental health resources including:
+Graduate school and postdoctoral training can be stressful, and you don’t have to navigate it alone. If you’re struggling, please feel free to reach out to the PI or a trusted colleague. Your well-being matters, and WashU offers a range of mental health resources, including:
 
 - [WashU Student Health Services](https://studenthealth.med.wustl.edu/primary-care-resources/mental-health-information/)
 - [WashU Center for Counseling & Psychological Services](https://counseling.washu.edu/)
