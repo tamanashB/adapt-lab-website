@@ -33,7 +33,7 @@ We ask how variant genomes rewire host cellular networks to facilitate infection
 
 - Functional genomics
 - Transcriptomics
-- Comparative proteomics
+- Proteomics
 - Molecular virology
 
 ### Uncovering Shared Principles
