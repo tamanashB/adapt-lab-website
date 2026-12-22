@@ -12,7 +12,7 @@ How do such viruses overcome these challenges? Do different virus families conve
 
 ### Alphavirus Evolution and Host Switching
 
-Alphaviruses are our primary model system. Using deep mutational scanning and experimental evolution approaches, we map how viral genomes adapt to replicate in arthropod vectors (like mosquitoes) and vertebrate hosts. We track adaptive signatures across the viral transmission chain to understand which mutations confer advantage in specific ecological contexts.
+Alphaviruses are our primary model system. Using deep mutational scanning and experimental evolution approaches, we map how viral genomes adapt to replicate in arthropod vectors (like mosquitoes) and vertebrate hosts. We track adaptive signatures across the viral transmission chain to understand which mutations confer advantage in specific ecological contexts. Read about our recent studies on how a single codon in the viral genome aids in multi-host adaptation.
 
 <img src="https://tamanashb.github.io/adapt-lab-website/images/selection.png" alt="Description" class="img-large">
 
