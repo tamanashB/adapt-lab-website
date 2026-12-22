@@ -11,14 +11,14 @@ For a full and up-to-date list, refer to our [Google Scholar profile](https://sc
 
 **The role of RNA elements in alphavirus dual-host adaptation.** Bhattacharya T†, Malik HS. *RNA*, *Under Review* † Corresponding author
 
-**A conserved in-frame stop codon acts as a multipotent defense mechanism in alphaviruses.** Bhattacharya T†, Freeman TS, Alleman EM, Wang F, Chechik L, Emerman M, Myles KM, Malik HS. *Science Advances*, 2025 — [Link](https://www.science.org/doi/full/10.1126/sciadv.aee6015) † Corresponding author
+**A conserved in-frame stop codon acts as a multipotent defense mechanism in alphaviruses.** Bhattacharya T†, Freeman TS#, Alleman EM#, Wang F, Chechik L, Emerman M, Myles KM, Malik HS. *Science Advances*, 2025 — [Link](https://www.science.org/doi/full/10.1126/sciadv.aee6015) † Corresponding author # Mentee
 
 
 ### 2025
 
-**A conserved opal termination codon optimizes a temperature-dependent trade-off between protein production and processing in alphaviruses.** Bhattacharya T†, Alleman EM, Freeman TS, Noyola AC, Emerman M, Malik HS. *Science Advances*, 11(16):eads7933, 2025 — [Link](https://www.science.org/doi/10.1126/sciadv.ads7933) † Corresponding author
+**A conserved opal termination codon optimizes a temperature-dependent trade-off between protein production and processing in alphaviruses.** Bhattacharya T†, Alleman EM#, Freeman TS#, Noyola AC#, Emerman M, Malik HS. *Science Advances*, 11(16):eads7933, 2025 — [Link](https://www.science.org/doi/10.1126/sciadv.ads7933) † Corresponding author # Mentee
 
-**Identification of AMOTL2 as an antiviral factor that enhances the human type I interferon response against Zika virus.** Willcox AC, Gobillot TA, Kikawa C, Baumgarten NE, Stoddard CI, Sung K, Bhattacharya T, Freeman TS, Marceau J, Humes D, Overbaugh J. *PNAS*, 2025 — [Link](https://pubmed.ncbi.nlm.nih.gov/40892926/)
+**Identification of AMOTL2 as an antiviral factor that enhances the human type I interferon response against Zika virus.** Willcox AC, Gobillot TA, Kikawa C, Baumgarten NE, Stoddard CI, Sung K, Bhattacharya T, Freeman TS#, Marceau J, Humes D, Overbaugh J. *PNAS*, 2025 — [Link](https://pubmed.ncbi.nlm.nih.gov/40892926/) # Mentee
 
 **Yellow Fever Virus Interactomes Reveal Common and Divergent Strategies of Replication and Evolution for Mosquito-borne Flaviviruses.** Kenaston MW, Cherkashchenko L, Skawinski CLS, Fishburn AT, Peddamallu V, Florio CJ, Robertson AE, Bhattacharya T, Young JM, Malik HS, Shah PS. *bioRxiv*, 2025 — [Link](https://www.biorxiv.org/content/10.1101/2025.06.14.659623.abstract)
 
