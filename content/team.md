@@ -2,7 +2,9 @@
 title: 
 ---
 
-## Principal Investigator
+## Our Team
+
+### Principal Investigator
 
 ![Lab illustration](https://tamanashb.github.io/adapt-lab-website/images/bhattacharya.png)
 
