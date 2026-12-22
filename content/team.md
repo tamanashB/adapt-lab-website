@@ -17,7 +17,7 @@ Born and raised in Calcutta, Tamanash attended graduate school at Indiana Univer
 
 </details>
 
-## Honorary Member
+### Honorary Member
 
 ![Lab illustration](https://tamanashb.github.io/adapt-lab-website/images/suzie.png)
 
