@@ -105,13 +105,19 @@ p {
 }
 details {
   margin: 1rem 0;
-  padding: 1rem;
-  background: #fafafa;
-  border-left: 4px solid #8b6f47;
-  border-radius: 2px;
+  padding: 1.5rem;
+  background: #f0f0f0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
 }
 
 details summary {
   font-weight: bold;
+  font-size: 1.1rem;
   color: #333;
+}
+
+details p {
+  margin-top: 1rem;
+  line-height: 1.6;
 }
