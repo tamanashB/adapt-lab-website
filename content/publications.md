@@ -33,15 +33,15 @@ For a full and up-to-date list, refer to our [Google Scholar profile](https://sc
 
 ### 2022
 
-**Differential viral RNA methylation contributes to pathogen blocking in Wolbachia-colonized arthropods.** Bhattacharya T, Yan L, Crawford JM, Zaher H, Newton IL, Hardy RW. *PLoS Pathogens*, 18(3):e1010393, 2022 — [Link](https://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1010393)
+**Differential viral RNA methylation contributes to pathogen blocking in Wolbachia-colonized arthropods.** Bhattacharya T, Yan L, Crawford JM, Zaher H, Newton IGL, Hardy RW. *PLoS Pathogens*, 18(3):e1010393, 2022 — [Link](https://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1010393)
 
 ---
 
 ### 2021
 
-**Wolbachia and virus alter the host transcriptome at the interface of nucleotide metabolism pathways.** Lindsey AR, Bhattacharya T, Hardy RW, Newton IL. *mBio*, 12(1), 2021 — [Link](https://mbio.asm.org/content/12/1/e03472-20)
+**Wolbachia and virus alter the host transcriptome at the interface of nucleotide metabolism pathways.** Lindsey AR, Bhattacharya T, Hardy RW, Newton ILG. *mBio*, 12(1), 2021 — [Link](https://mbio.asm.org/content/12/1/e03472-20)
 
-**Evidence of Adaptive Evolution in Wolbachia-Regulated Gene DNMT2 and Its Role in the Dipteran Immune Response and Pathogen Blocking.** Bhattacharya T, Rice DW, Crawford JM, Hardy RW, Newton IL. *Viruses*, 13(8):1464, 2021 — [Link](https://www.mdpi.com/1999-4915/13/8/1464)
+**Evidence of Adaptive Evolution in Wolbachia-Regulated Gene DNMT2 and Its Role in the Dipteran Immune Response and Pathogen Blocking.** Bhattacharya T, Rice DW, Crawford JM, Hardy RW, Newton ILG. *Viruses*, 13(8):1464, 2021 — [Link](https://www.mdpi.com/1999-4915/13/8/1464)
 
 ---
 
@@ -53,13 +53,13 @@ For a full and up-to-date list, refer to our [Google Scholar profile](https://sc
 
 ### 2019
 
-**Mi Casa es Su Casa: How an Intracellular Symbiont Manipulates Host Biology.** Bhattacharya T, Newton IL. *Environmental Microbiology*, 21(9):3188-96, 2019 — [Link](https://onlinelibrary.wiley.com/doi/abs/10.1111/1462-2920.13964)
+**Mi Casa es Su Casa: How an Intracellular Symbiont Manipulates Host Biology.** Bhattacharya T, Newton ILG. *Environmental Microbiology*, 21(9):3188-96, 2019 — [Link](https://onlinelibrary.wiley.com/doi/abs/10.1111/1462-2920.13964)
 
 ---
 
 ### 2018
 
-**Conflict in the Intracellular Lives of Endosymbionts and Viruses: A Mechanistic Look at Wolbachia-Mediated Pathogen-blocking.** Lindsey AR*, Bhattacharya T*, Newton IL, Hardy RW. *Viruses*, 10(4):141, 2018 — [Link](https://www.mdpi.com/1999-4915/10/4/141) *co-first authors
+**Conflict in the Intracellular Lives of Endosymbionts and Viruses: A Mechanistic Look at Wolbachia-Mediated Pathogen-blocking.** Lindsey AR*, Bhattacharya T*, Newton ILG, Hardy RW. *Viruses*, 10(4):141, 2018 — [Link](https://www.mdpi.com/1999-4915/10/4/141) *co-first authors
 
 **Chikungunya virus: genomic microevolution in Eastern India and its in-silico epitope prediction.** Dutta SK, Bhattacharya T, Tripathi A. *3 Biotech*, 8(7):318, 2018 — [Link](https://www.ncbi.nlm.nih.gov/pubmed/30023150)
 
