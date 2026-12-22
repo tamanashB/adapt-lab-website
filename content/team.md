@@ -7,7 +7,7 @@ title:
 ![Lab illustration](https://tamanashb.github.io/adapt-lab-website/images/bhattacharya.png)
 
 <details>
-<summary><strong>Tamanash Bhattacharya</strong> - Principal Investigator</summary>
+<summary><strong>Tamanash Bhattacharya</strong> - Asst. Prof of Molecular Microbiology </summary>
 
 [Email](mailto:tamanash@wustl.edu) | [Google Scholar](https://scholar.google.com/citations?user=cMWTTUkAAAAJ&hl=en) | [GitHub](https://github.com/tamanashB) | [Bluesky](https://bsky.app/profile/tamanash.bsky.app)
 
