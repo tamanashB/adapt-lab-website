@@ -25,7 +25,7 @@ Alphaviruses are our primary model system. Using deep mutational scanning and ex
 
 ### Systems Approaches to Understanding Virus-Host Interactions
 
-We ask how variant genomes rewire host cellular networks to facilitate infection. To understand virus-host coevolution more broadly, we use DMS-informed comparative proteomics to map virus-host protein interaction networks and identify host factors shaping viral evolution. A key focus is alphavirus nsP3, a nonstructural protein with strong adaptive signatures that influence host tropism, virulence, and fundamental aspects of replication.
+We ask how variant genomes rewire host cellular networks to facilitate infection. To understand virus-host coevolution more broadly, we use DMS-informed comparative proteomics and functional genomics to map virus-host interaction networks and identify host factors shaping viral evolution. A key focus are alphavirus nonstructural proteins and RNA elements with strong adaptive signatures that influence host tropism, virulence, and fundamental aspects of replication.
 
 <img src="https://tamanashb.github.io/adapt-lab-website/images/landscape_temperature.png" alt="Description" class="img-large">
 
