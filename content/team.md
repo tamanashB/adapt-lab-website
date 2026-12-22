@@ -16,7 +16,7 @@ Born and raised in Calcutta, Tamanash attended graduate school at Indiana Univer
 
 ## Join Us
 
-Our lab is soon to be up and running at WashU, and we are excited to build a team of curious, motivated scientists who want to ask overarching questions about arbovirus evolution and host-pathogen interactions. We are actively looking for enthusiastic people to join us at all career stages.
+Our lab is soon to be up and running at WashU, and we are excited to build a team of curious, motivated scientists who want to ask overarching questions about arbovirus evolution and host-pathogen interactions. We are actively looking for enthusiastic people to join us at all career stages. Get in touch at tamanash@wustl.edu — we look forward to hearing from you!
 
 ### Prospective Postdoctoral Researchers
 
@@ -29,8 +29,6 @@ If you’re interested in joining the lab as a Ph.D. student, we’d be delighte
 ### Undergraduate Researchers and Research Technicians
 
 We welcome inquiries from motivated undergraduates and post-baccalaureate students who are considering graduate or medical school in the next 1-2 years and are looking for hands-on research experience. Laboratory work can be rewarding, though it does require a meaningful time commitment. To make the most of the experience, undergraduates are expected to dedicate at least **10 hours per week** to research. If you have the time and are interested in our work, we’d love to hear from you. Please send us a brief email introducing yourself and sharing what interests you about the lab. 
-
-Get in touch at tamanash@wustl.edu — we look forward to hearing from you!
 
 ## Honorary Member
 
