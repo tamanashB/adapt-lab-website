@@ -13,10 +13,6 @@ If you’re a prospective postdoc, graduate student, or research staff member, w
 
 Email: tamanash@wustl.edu
 
-Office Phone: TBD
-
-Lab Phone: TBD
-
 ---
 ### Map Directions
 
