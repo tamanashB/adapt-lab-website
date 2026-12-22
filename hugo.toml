@@ -61,7 +61,7 @@ paginate = 10
   weight = 3
 
 [[menu.main]]
-  name = "Philosophy"
+  name = "Resources"
   url = "/resources/"
   weight = 4
 
