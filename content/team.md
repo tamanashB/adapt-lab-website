@@ -32,7 +32,7 @@ title:
 
 <div class="team-card">
   <div class="team-photo">
-    <img src="/images/suzie.png" alt="Suzie C">
+    <img src="https://tamanashb.github.io/adapt-lab-website/images/suzie.png" alt="Suzie C">
   </div>
   <div class="team-content">
     <h3>Suzie C</h3>
