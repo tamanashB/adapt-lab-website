@@ -4,29 +4,44 @@ title:
 
 ## Our Team
 
+<div class="team-section">
+
 ### Principal Investigator
 
-![Lab illustration](https://tamanashb.github.io/adapt-lab-website/images/bhattacharya.png)
-
-<details>
-<summary><strong>Tamanash Bhattacharya</strong> - Assistant Professor of Molecular Microbiology </summary>
-
-[Email](mailto:tamanash@wustl.edu) | [Google Scholar](https://scholar.google.com/citations?user=cMWTTUkAAAAJ&hl=en) | [GitHub](https://github.com/tamanashB) | [Bluesky](https://bsky.app/profile/tamanash.bsky.app)
-
-Born and raised in Calcutta, Tamanash attended graduate school at Indiana University (Hoo Hoo Hoo Hoosiers!) in the labs of **Richard Hardy** and **Irene Newton**, where he studied how the bacterial endosymbiont *Wolbachia pipientis*—a staple member of arthropod microbiota—protects insects against RNA viruses. He later moved to Seattle to join **Harmit Malik's** lab at Fred Hutch, where he explored a fundamental question: How do viruses maintain transmission across host species that diverged 700 million years ago? Tamanash discovered viral strategies for overcoming temperature- and innate immunity-driven constraints. He hopes to uncover universal principles and molecular "rules" of multi-host adaptation. Outside the lab, Tamanash enjoys spicy Szechuan Chinese cuisine, tales of cosmic horror, and spending cherished time with family and friends.
-
-</details>
+<div class="team-card">
+  <div class="team-photo">
+    ![Tamanash Bhattacharya](https://tamanashb.github.io/adapt-lab-website/images/bhattacharya.png)
+  </div>
+  <div class="team-content">
+    <h3>Tamanash Bhattacharya</h3>
+    <p class="team-title">Assistant Professor of Molecular Microbiology</p>
+    <div class="team-links">
+      [Email](mailto:tamanash@wustl.edu) | [Google Scholar](https://scholar.google.com/citations?user=cMWTTUkAAAAJ&hl=en) | [GitHub](https://github.com/tamanashB) | [Bluesky](https://bsky.app/profile/tamanash.bsky.app)
+    </div>
+    <details class="team-bio">
+      <summary>Read bio</summary>
+      Born and raised in Calcutta, Tamanash attended graduate school at Indiana University (Hoo Hoo Hoo Hoosiers!) in the labs of **Richard Hardy** and **Irene Newton**, where he studied how the bacterial endosymbiont *Wolbachia pipientis*—a staple member of arthropod microbiota—protects insects against RNA viruses. He later moved to Seattle to join **Harmit Malik's** lab at Fred Hutch, where he explored a fundamental question: How do viruses maintain transmission across host species that diverged 700 million years ago? Tamanash discovered viral strategies for overcoming temperature- and innate immunity-driven constraints. He hopes to uncover universal principles and molecular "rules" of multi-host adaptation. Outside the lab, Tamanash enjoys spicy Szechuan Chinese cuisine, tales of cosmic horror, and spending cherished time with family and friends.
+    </details>
+  </div>
+</div>
 
 ### Honorary Member
 
-![Lab illustration](https://tamanashb.github.io/adapt-lab-website/images/suzie.png)
+<div class="team-card">
+  <div class="team-photo">
+    ![Suzie C](https://tamanashb.github.io/adapt-lab-website/images/suzie.png)
+  </div>
+  <div class="team-content">
+    <h3>Suzie C</h3>
+    <p class="team-title">Emotional Support Agent</p>
+    <details class="team-bio">
+      <summary>Read bio</summary>
+      Born and raised in South Dakota, Suzie is particularly fond of bananas, watermelons, and snuggles.
+    </details>
+  </div>
+</div>
 
-<details>
-<summary><strong>Suzie C</strong> - Emotional Support Agent</summary>
-
-Born and raised in South Dakota, Suzie is particularly fond of bananas, watermelons, and snuggles.
-
-</details>
+</div>
 
 ## Join Us
 
@@ -34,13 +49,12 @@ We are excited to build a team of curious, motivated scientists who want to ask 
 
 ### Prospective Postdoctoral Researchers
 
-We’d love to hear from highly motivated individuals interested in exploring the biology of viral host adaptation through computational biology, functional genomics, and proteomics. Please email us your CV, a brief note about what draws you to the lab, and what you hope to accomplish during your postdoc.
+We'd love to hear from highly motivated individuals interested in exploring the biology of viral host adaptation through computational biology, functional genomics, and proteomics. Please email us your CV, a brief note about what draws you to the lab, and what you hope to accomplish during your postdoc.
 
 ### Prospective Graduate Students
 
-If you’re interested in joining the lab as a Ph.D. student, we’d be delighted to hear from you—whether before or after you apply to the [Division of Biology & Biomedical Sciences Graduate Program at Washington University in St. Louis] (https://dbbs.wustl.edu). Please email us your CV, along with a brief description of your research interests and what excites you about our work.
+If you're interested in joining the lab as a Ph.D. student, we'd be delighted to hear from you—whether before or after you apply to the [Division of Biology & Biomedical Sciences Graduate Program at Washington University in St. Louis](https://dbbs.wustl.edu). Please email us your CV, along with a brief description of your research interests and what excites you about our work.
 
 ### Undergraduate Researchers and Research Technicians
 
-We welcome inquiries from motivated undergraduates and post-baccalaureate students who are considering graduate or medical school in the next 1-2 years and are looking for hands-on research experience. Laboratory work can be rewarding, though it does require a meaningful time commitment. To make the most of the experience, undergraduates are expected to dedicate at least **10 hours per week** to research. If you have the time and are interested in our work, we’d love to hear from you. Please send us a brief email introducing yourself and sharing what interests you about the lab. 
-
+We welcome inquiries from motivated undergraduates and post-baccalaureate students who are considering graduate or medical school in the next 1-2 years and are looking for hands-on research experience. Laboratory work can be rewarding, though it does require a meaningful time commitment. To make the most of the experience, undergraduates are expected to dedicate at least **10 hours per week** to research. If you have the time and are interested in our work, we'd love to hear from you. Please send us a brief email introducing yourself and sharing what interests you about the lab.
