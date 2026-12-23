@@ -16,7 +16,7 @@ title:
     <h3>Tamanash Bhattacharya</h3>
     <p class="team-title">Assistant Professor of Molecular Microbiology</p>
     <div class="team-links">
-      [Email](tamanash@wustl.edu) | [Google Scholar](https://scholar.google.com/citations?user=cMWTTUkAAAAJ&hl=en) | [GitHub](https://github.com/tamanashB) | [Bluesky](https://bsky.app/profile/tamanash.bsky.app)
+      [Email](mailto:tamanash@wustl.edu) | [Google Scholar](https://scholar.google.com/citations?user=cMWTTUkAAAAJ&hl=en) | [GitHub](https://github.com/tamanashB) | [Bluesky](https://bsky.app/profile/tamanash.bsky.app)
     </div>
     <details class="team-bio">
       <summary>Read bio</summary>
