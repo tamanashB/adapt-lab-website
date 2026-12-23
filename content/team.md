@@ -10,7 +10,7 @@ title:
 
 <div class="team-card">
   <div class="team-photo">
-    ![Tamanash Bhattacharya](https://tamanashb.github.io/adapt-lab-website/images/bhattacharya.png)
+    ![Tamanash Bhattacharya](/images/bhattacharya.png)
   </div>
   <div class="team-content">
     <h3>Tamanash Bhattacharya</h3>
@@ -29,7 +29,7 @@ title:
 
 <div class="team-card">
   <div class="team-photo">
-    ![Suzie C](https://tamanashb.github.io/adapt-lab-website/images/suzie.png)
+    ![Suzie C](images/suzie.png)
   </div>
   <div class="team-content">
     <h3>Suzie C</h3>
