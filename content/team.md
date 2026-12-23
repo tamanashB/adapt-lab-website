@@ -14,7 +14,7 @@ title:
   </div>
   <div class="team-content">
     <h3>Tamanash Bhattacharya</h3>
-    <p class="team-title">Assistant Professor of Molecular Microbiology</p>
+    <p class="team-title">Assistant Professor</p>
     <div class="team-links">
       <a href="mailto:tamanash@wustl.edu">Email</a> | 
       <a href="https://scholar.google.com/citations?user=cMWTTUkAAAAJ&hl=en">Google Scholar</a> | 
