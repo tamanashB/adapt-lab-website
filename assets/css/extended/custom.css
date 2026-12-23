@@ -132,9 +132,9 @@ details summary:hover {
   gap: 2rem;
   align-items: flex-start;
   padding: 2rem;
-  border: 1px solid #ddd;
-  border-radius: 8px;
-  background: #fafafa;
+  border: none;
+  border-radius: 0;
+  background: transparent;
   transition: box-shadow 0.3s ease;
 }
 
