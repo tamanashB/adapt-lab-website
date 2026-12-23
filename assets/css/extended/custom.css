@@ -219,14 +219,14 @@ details summary:hover {
 }
 
 .team-bio[open] summary {
-  margin-bottom: 1rem;
+  margin-bottom: 0.5rem;
 }
 
 /* Responsive Design */
 @media (max-width: 768px) {
   .team-card {
     flex-direction: column;
-    padding: 1.5rem;
+    padding: 0.5rem;
     gap: 1rem;
   }
 
