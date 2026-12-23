@@ -120,3 +120,126 @@ details summary {
 details summary:hover {
   color: #666;
 }
+/* Team Card Styling */
+.team-section {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.team-card {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+  padding: 2rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #fafafa;
+  transition: box-shadow 0.3s ease;
+}
+
+.team-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.team-photo {
+  flex-shrink: 0;
+  width: 180px;
+  height: 180px;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.team-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.team-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.team-content h3 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.team-title {
+  margin: 0;
+  font-size: 1rem;
+  color: #666;
+  font-weight: 500;
+}
+
+.team-links {
+  font-size: 0.95rem;
+  margin: 0.5rem 0;
+}
+
+.team-links a {
+  color: #0066cc;
+  text-decoration: none;
+  margin-right: 0.5rem;
+}
+
+.team-links a:hover {
+  text-decoration: underline;
+}
+
+.team-bio {
+  margin: 1rem 0 0 0;
+  padding: 0;
+  border: none;
+  background: transparent;
+}
+
+.team-bio summary {
+  padding: 0.5rem 0;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #0066cc;
+  cursor: pointer;
+  border: none;
+}
+
+.team-bio summary:hover {
+  color: #0052a3;
+  text-decoration: underline;
+}
+
+.team-bio[open] summary {
+  margin-bottom: 1rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .team-card {
+    flex-direction: column;
+    padding: 1.5rem;
+    gap: 1rem;
+  }
+
+  .team-photo {
+    width: 100%;
+    height: 250px;
+  }
+
+  .team-content h3 {
+    font-size: 1.25rem;
+  }
+
+  .team-title {
+    font-size: 0.9rem;
+  }
+
+  .team-links {
+    font-size: 0.85rem;
+  }
+}
