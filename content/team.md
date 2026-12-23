@@ -10,7 +10,7 @@ title:
 
 <div class="team-card">
   <div class="team-photo">
-    ![Tamanash Bhattacharya](https://tamanashb.github.io/adapt-lab-website/images/bhattacharya.png)
+    (https://tamanashb.github.io/adapt-lab-website/images/bhattacharya.png)
   </div>
   <div class="team-content">
     <h3>Tamanash Bhattacharya</h3>
