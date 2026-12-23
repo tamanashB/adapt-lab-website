@@ -227,7 +227,7 @@ details summary:hover {
   .team-card {
     flex-direction: column;
     padding: 0.5rem;
-    gap: 1rem;
+    gap: 0.5rem;
   }
 
   .team-photo {
