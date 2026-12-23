@@ -40,5 +40,5 @@ We ask how variant genomes rewire host cellular networks to facilitate infection
 
 Do virus families that share ecological niches (vector &#8594; vertebrate &#8594; vector) converge on similar molecular strategies? What are the molecular "rules" governing host-switching, and do they apply beyond arboviruses to other viruses that jump between hosts? Identifying these "rules" provides a predictive framework for understanding future zoonotic emergence and pandemic risk.
 
-<img src="https://tamanashb.github.io/adapt-lab-website/images/profile.png" alt="Description" class="img-large">
+<img src="https://tamanashb.github.io/adapt-lab-website/images/tree_host.png" alt="Description" class="img-large">
 
