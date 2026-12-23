@@ -6,37 +6,40 @@ title:
 
 <div class="team-section">
 
-### Principal Investigator
+<h3>Principal Investigator</h3>
 
 <div class="team-card">
   <div class="team-photo">
-   ![Tamanash Bhattacharya](https://tamanashb.github.io/adapt-lab-website/images/bhattacharya.png)
+    <img src="/images/bhattacharya.png" alt="Tamanash Bhattacharya">
   </div>
   <div class="team-content">
     <h3>Tamanash Bhattacharya</h3>
     <p class="team-title">Assistant Professor of Molecular Microbiology</p>
     <div class="team-links">
-      [Email](mailto:tamanash@wustl.edu) | [Google Scholar](https://scholar.google.com/citations?user=cMWTTUkAAAAJ&hl=en) | [GitHub](https://github.com/tamanashB) | [Bluesky](https://bsky.app/profile/tamanash.bsky.app)
+      <a href="mailto:tamanash@wustl.edu">Email</a> | 
+      <a href="https://scholar.google.com/citations?user=cMWTTUkAAAAJ&hl=en">Google Scholar</a> | 
+      <a href="https://github.com/tamanashB">GitHub</a> | 
+      <a href="https://bsky.app/profile/tamanash.bsky.app">Bluesky</a>
     </div>
     <details class="team-bio">
       <summary>Read bio</summary>
-      Born and raised in Calcutta, Tamanash attended graduate school at Indiana University (Hoo Hoo Hoo Hoosiers!) in the labs of **Richard Hardy** and **Irene Newton**, where he studied how the bacterial endosymbiont *Wolbachia pipientis*—a staple member of arthropod microbiota—protects insects against RNA viruses. He later moved to Seattle to join **Harmit Malik's** lab at Fred Hutch, where he explored a fundamental question: How do viruses maintain transmission across host species that diverged 700 million years ago? Tamanash discovered viral strategies for overcoming temperature- and innate immunity-driven constraints. He hopes to uncover universal principles and molecular "rules" of multi-host adaptation. Outside the lab, Tamanash enjoys spicy Szechuan Chinese cuisine, tales of cosmic horror, and spending cherished time with family and friends.
+      <p>Born and raised in Calcutta, Tamanash attended graduate school at Indiana University (Hoo Hoo Hoo Hoosiers!) in the labs of <strong>Richard Hardy</strong> and <strong>Irene Newton</strong>, where he studied how the bacterial endosymbiont <em>Wolbachia pipientis</em>—a staple member of arthropod microbiota—protects insects against RNA viruses. He later moved to Seattle to join <strong>Harmit Malik's</strong> lab at Fred Hutch, where he explored a fundamental question: How do viruses maintain transmission across host species that diverged 700 million years ago? Tamanash discovered viral strategies for overcoming temperature- and innate immunity-driven constraints. He hopes to uncover universal principles and molecular "rules" of multi-host adaptation. Outside the lab, Tamanash enjoys spicy Szechuan Chinese cuisine, tales of cosmic horror, and spending cherished time with family and friends.</p>
     </details>
   </div>
 </div>
 
-### Honorary Member
+<h3>Honorary Member</h3>
 
 <div class="team-card">
   <div class="team-photo">
-    ![Suzie C](images/suzie.png)
+    <img src="/images/suzie.png" alt="Suzie C">
   </div>
   <div class="team-content">
     <h3>Suzie C</h3>
     <p class="team-title">Emotional Support Agent</p>
     <details class="team-bio">
       <summary>Read bio</summary>
-      Born and raised in South Dakota, Suzie is particularly fond of bananas, watermelons, and snuggles.
+      <p>Born and raised in South Dakota, Suzie is particularly fond of bananas, watermelons, and snuggles.</p>
     </details>
   </div>
 </div>
