@@ -112,7 +112,7 @@ details {
 }
 
 details summary {
-  padding: 2rem 0;
+  padding: 1rem 0;
   font-weight: regular;
   color: #333;
 }
@@ -129,9 +129,9 @@ details summary:hover {
 
 .team-card {
   display: flex;
-  gap: 2rem;
+  gap: 1.2rem;
   align-items: flex-start;
-  padding: 2rem;
+  padding: 0.9rem;
   border: none;
   border-radius: 0;
   background: transparent;
@@ -236,7 +236,7 @@ details summary:hover {
   }
 
   .team-content h3 {
-    font-size: 1.25rem;
+    font-size: 0.9rem;
   }
 
   .team-title {
