@@ -124,14 +124,14 @@ details summary:hover {
 .team-section {
   display: flex;
   flex-direction: column;
-  gap: 2rem;
+  gap: 0.8rem;
 }
 
 .team-card {
   display: flex;
-  gap: 1.2rem;
+  gap: 0.6rem;
   align-items: flex-start;
-  padding: 0.9rem;
+  padding: 0.6rem;
   border: none;
   border-radius: 0;
   background: transparent;
