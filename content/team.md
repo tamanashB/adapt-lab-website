@@ -10,7 +10,7 @@ title:
 
 <div class="team-card">
   <div class="team-photo">
-    <img src="/images/bhattacharya.png" alt="Tamanash Bhattacharya">
+    <img src="static/images/bhattacharya.png" alt="Tamanash Bhattacharya">
   </div>
   <div class="team-content">
     <h3>Tamanash Bhattacharya</h3>
