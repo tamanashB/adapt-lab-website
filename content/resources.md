@@ -65,4 +65,4 @@ Graduate school and postdoctoral training can be stressful, and you don’t have
 
 ### Resources for the Lab
 
-[Lab Resources](https://github.com/tamanashB/adapt_lab_resources)
+[TCID50_calculator](https://github.com/tamanashB/adapt-lab-website/protocols/tcid50/)
