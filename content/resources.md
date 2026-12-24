@@ -66,4 +66,5 @@ Graduate school and postdoctoral training can be stressful, and you don’t have
 ### Resources for the Lab
 
 [TCID50 — Reed–Muench interactive worksheet](https://tamanashB.github.io/adapt-lab-website/protocols/tcid50/)
+
 [Floreada.io](https://floreada.io/analysis)
