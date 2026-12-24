@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Reed–Muench | TCID₅₀ Calculator</title><link rel="stylesheet" href="./style.css"><script src="./script.js" defer></script></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>TCID₅₀ | Reed–Muench &amp; Improved Kärber</title><link rel="stylesheet" href="./style.css"><script src="./script.js" defer></script></head>
 <body>
 <header><div class="wrap"><a class="brand" href="./index.html">Laboratory calculators</a><a href="https://www.virosin.org/tcid50/TCID50.html#Reed-Muench-method" target="_blank" rel="noopener noreferrer">Reference ↗</a></div></header>
 <main class="wrap">
-<div class="intro"><h1>Reed–Muench calculator</h1><p>Calculate a 50% endpoint from existing dilution-series observations.</p></div>
+<div class="intro"><h1>TCID₅₀ calculator</h1><p>Reed–Muench and Improved Kärber methods for existing observations.</p></div>
 <form id="calculator" novalidate>
 <section class="panel">
 <h2>Input parameters</h2>
@@ -17,12 +17,19 @@
 <div class="section-head"><h2>Observed counts</h2><button type="button" class="secondary" id="add-row">+ Add row</button></div>
 <div class="table-scroll"><table><thead><tr><th scope="col">Dilution</th><th scope="col">Positive</th><th scope="col">Total</th><th scope="col" class="visually-hidden-cell">Remove</th></tr></thead><tbody id="rows"></tbody></table></div>
 <p class="hint">Rows are ordered from the least diluted to the most diluted. Remove unused rows; enter only measured observations.</p>
+<fieldset class="method-select"><legend>Calculation method</legend>
+<label><input type="radio" name="method" value="both" checked> Both methods</label>
+<label><input type="radio" name="method" value="rm"> Reed–Muench</label>
+<label><input type="radio" name="method" value="ik"> Improved Kärber</label>
+</fieldset>
 <div class="actions"><button type="submit" class="primary">Calculate TCID₅₀</button><button type="button" id="reset" class="secondary">Reset</button></div>
 <p id="message" role="status" aria-live="polite"></p>
 </section>
 </form>
 <section class="panel results" id="results" hidden aria-labelledby="result-title">
-<h2 id="result-title">Calculated result</h2>
+<h2 id="result-title">Reed–Muench</h2>
+<p id="rm-error" class="method-error" role="status" hidden></p>
+<div id="rm-content">
 <div class="result-grid">
 <div class="metric main-metric"><span>TCID₅₀/mL</span><strong id="titer">—</strong></div>
 <div class="metric"><span>log₁₀ TCID₅₀/mL</span><strong id="log-titer">—</strong></div>
@@ -31,6 +38,25 @@
 <p class="result-note" id="bracket"></p>
 <h3>Intermediate calculations</h3>
 <div class="table-scroll"><table class="calculated"><thead><tr><th scope="col">log₁₀ dilution</th><th scope="col">Positive / total</th><th scope="col">Cumulative positive</th><th scope="col">Cumulative negative</th><th scope="col">Cumulative positive (%)</th></tr></thead><tbody id="calculated"></tbody></table></div>
-</section>
+</div></section>
+<section class="panel results" id="ik-results" hidden aria-labelledby="ik-title">
+<h2 id="ik-title">Improved Kärber</h2>
+<p id="ik-error" class="method-error" role="status" hidden></p>
+<div id="ik-content">
+<div class="result-grid">
+<div class="metric main-metric"><span>TCID₅₀/mL</span><strong id="ik-titer">—</strong></div>
+<div class="metric"><span>log₁₀ TCID₅₀/mL</span><strong id="ik-log-titer">—</strong></div>
+<div class="metric"><span>log₁₀ endpoint dilution</span><strong id="ik-endpoint">—</strong></div>
+</div>
+<div class="ci-grid">
+<div class="metric"><span>95% confidence interval (TCID₅₀/mL)</span><strong id="ik-ci">—</strong></div>
+<div class="metric"><span>95% CI (log₁₀ TCID₅₀/mL)</span><strong id="ik-log-ci">—</strong></div>
+<div class="metric"><span>Standard error (log₁₀ endpoint)</span><strong id="ik-se">—</strong></div>
+</div>
+<p class="result-note" id="ik-warning"></p>
+<h3>Intermediate calculations</h3>
+<div class="table-scroll"><table class="calculated"><thead><tr><th scope="col">log₁₀ dilution</th><th scope="col">Positive / total</th><th scope="col">Observed positive (%)</th><th scope="col">p(1−p)/n</th></tr></thead><tbody id="ik-calculated"></tbody></table></div>
+<p class="hint">Normal-approximation confidence interval as described by Lei et al. (2021), which attributes the improved method to Sun (1963).</p>
+</div></section>
 <footer><p>Method reference: <a href="https://doi.org/10.1007/s12250-020-00230-5" target="_blank" rel="noopener noreferrer">Lei et al., <i>Virologica Sinica</i> (2021)</a>. <a href="https://www.virosin.org/tcid50/TCID50.html#Reed-Muench-method" target="_blank" rel="noopener noreferrer">Original calculator</a>.</p><p>Calculations run locally in your browser; no logging or data storage.</p></footer>
 </main></body></html>

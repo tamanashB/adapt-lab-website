@@ -1,51 +1,28 @@
-# TCID₅₀ — Reed–Muench documentation worksheet
+# TCID₅₀ — Reed–Muench and Improved Kärber calculator
 
-A self-contained, GitHub Pages-compatible laboratory documentation worksheet for recording experiment metadata, referencing observations and independently reviewed results, and archiving records.
+A standalone browser calculator for previously collected observations. No record logging, local storage, or external dependencies.
 
-- [Open the interactive worksheet](./index.html) (from the published GitHub Pages site)
-- [Original Reed–Muench reference calculator](https://www.virosin.org/tcid50/TCID50.html#Reed-Muench-method)
+## Installation in Hugo
 
-This worksheet does not calculate infectivity or specify experimental conditions. Use your institution's approved SOPs and documentation policies.
+Copy the entire folder to `static/protocols/tcid50/` in your Hugo project, replacing the previous calculator files. Keep all files together. Run `hugo server` and open the published route `/protocols/tcid50/`. Commit the folder to the source branch of your GitHub Pages deployment.
 
 ## Files
 
 | File | Purpose |
 | --- | --- |
-| README.md | Documentation and deployment instructions |
-| index.html | Worksheet interface |
-| style.css | Responsive and printable styling |
-| script.js | Record entry, browser storage, CSV export and print report |
-
-## Add to an existing GitHub repository
-
-1. Extract the ZIP.
-2. Copy the entire `tcid50/` directory into your existing Pages publishing source, for example `protocols/tcid50/` or `docs/protocols/tcid50/`. Keep all four files together.
-3. Commit and push to the branch used by your GitHub Pages deployment.
-4. Open the deployed route, for example `https://USERNAME.github.io/REPOSITORY/protocols/tcid50/`.
-5. Add an explicit link to that deployed route in your repository's main README.
-
-GitHub repository file previews do not execute this HTML worksheet; open the published Pages URL. If Pages is already enabled, retain the existing build configuration. If your repo uses a Pages workflow, place the folder where that workflow copies static files into its output. No Jekyll configuration change should be necessary for a conventional static publishing source. The stylesheet and script use relative paths, so the worksheet supports project-site subdirectories.
-
-## Use the worksheet
-
-- Enter experiment and sample identifiers, operator, date and SOP or notebook references.
-- Save references to the original observations and separately reviewed records.
-- Use the documentation checklist and optional review fields to record status.
-- Use **New record** and the **Saved records** selector to maintain multiple local records.
-- Use **Export current record** or **Export all records** for CSV archives.
-- Use **Print / save as PDF** to create a printable report of the selected record.
-- Use the external reference link to access the original published calculator.
-
-## Data storage
-
-Records autosave in the current browser's local storage. Storage is scoped to the website origin and worksheet route. Records are not written back to GitHub, synchronized between browsers or uploaded to a server by the worksheet. Browser settings, clearing site data, private browsing, changing origins or moving the worksheet route may make local records unavailable. Browser storage is not a secure laboratory database: avoid sensitive identifiers and export records to approved storage regularly. CSV exports are UTF-8 with column headings and multiline text quoted; text that may be parsed as a spreadsheet formula is prefixed with an apostrophe. CSV export is one-way; there is no CSV import function.
-
-For local testing, serve the directory using a static server (for example, run `python3 -m http.server 8000` from the containing directory and open `http://localhost:8000/tcid50/`). Browser persistence for pages opened directly using `file://` is not guaranteed.
-
-## Reference
-
-[Reed–Muench method — Virologica Sinica TCID50 resource](https://www.virosin.org/tcid50/TCID50.html#Reed-Muench-method).
+| index.html | Input and output interface |
+| style.css | Responsive styling |
+| script.js | Calculation, validation and table updates |
+| README.md | Installation and scope |
 
 ## Scope
 
-This package is a documentation aid; it is not a validated electronic laboratory notebook, an assay SOP, or an embedded calculator. The review checklist records user-entered status and does not validate an experiment.
+Select Reed–Muench, Improved Kärber, or Both methods. Both estimates use the same entered observations. Improved Kärber includes the normal-approximation 95% confidence interval and standard error, as reported in equations 4–6 of the linked paper. Inputs represent a constant dilution factor, initial log dilution, recorded volume, and positive and total observations. The reference's equal-total assumption is enforced. Reed–Muench requires a unique 50% cumulative endpoint. Improved Kärber requires observed responses that bracket 50% and the first row to have the highest observed response; an estimate outside the observed range is not reported. A nonzero final response or zero calculated standard error is flagged for interpretation. Increasing observed positive counts prompt a review warning. No assay procedure or experimental conditions are prescribed.
+
+## Reference
+
+Lei C, Yang J, Hu J, Sun X. On the Calculation of TCID50 for Quantitation of Virus Infectivity. Virologica Sinica 36, 141–144 (2021). [DOI](https://doi.org/10.1007/s12250-020-00230-5).
+
+The article attributes the improved method to Sun (1963), despite the website heading listing 1931.
+
+[Original reference calculator](https://www.virosin.org/tcid50/TCID50.html#Reed-Muench-method).
