@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>TCID₅₀ | Laboratory worksheet</title>
+<link rel="stylesheet" href="./style.css">
+<script src="./script.js" defer></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="shell mast-inner">
+    <div class="brand"><span class="brand-mark" aria-hidden="true">T</span><span>Laboratory worksheets</span></div>
+    <a href="https://www.virosin.org/tcid50/TCID50.html#Reed-Muench-method" target="_blank" rel="noopener noreferrer">Reference calculator ↗</a>
+  </div>
+</header>
+<main class="shell">
+  <div class="intro">
+    <div><p class="eyebrow">EXPERIMENT RECORD</p><h1>TCID₅₀ <span>· Reed–Muench</span></h1><p>Document an experiment, reference the published method, and archive your record.</p></div>
+    <div id="save-status" class="status" role="status" aria-live="polite">Loading record…</div>
+  </div>
+  <noscript><p class="notice">Enable JavaScript to save, export and print records.</p></noscript>
+  <div class="workspace">
+    <form id="worksheet" autocomplete="off">
+      <section class="panel" aria-labelledby="metadata-title">
+        <h2 id="metadata-title">Experiment information</h2>
+        <div class="fields">
+          <label>Experiment ID<input id="experiment" name="experiment" placeholder="Record identifier"></label>
+          <label>Sample ID<input id="sample" name="sample" placeholder="Sample identifier"></label>
+          <label>Operator<input id="operator" name="operator" placeholder="Name or initials"></label>
+          <label>Date<input id="date" name="date" type="date"></label>
+          <label class="wide">Project / notebook reference<input id="project" name="project" placeholder="Project or notebook entry"></label>
+          <label class="wide">Approved SOP / protocol reference<input id="sop" name="sop" placeholder="Document name, version or link"></label>
+        </div>
+      </section>
+      <section class="panel" aria-labelledby="observations-title">
+        <h2 id="observations-title">Experimental record</h2>
+        <p class="section-description">Record documentation and reference locations for the underlying observations.</p>
+        <label>Raw data location<textarea name="raw" id="raw" rows="2" placeholder="File name, notebook page or approved storage location"></textarea></label>
+        <label>Observations and deviations<textarea name="notes" id="notes" rows="5" placeholder="Observations, record context and deviations"></textarea></label>
+        <label>Results / report reference<textarea name="report" id="report" rows="3" placeholder="Reference to separately reviewed results or report"></textarea></label>
+      </section>
+      <section class="panel" aria-labelledby="review-title">
+        <h2 id="review-title">Documentation review</h2>
+        <div class="check-summary"><progress id="review-progress" max="4" value="0" aria-label="Documentation checklist progress"></progress><span id="review-count">0 / 4</span></div>
+        <div class="checks">
+          <label><input type="checkbox" name="sopChecked"> Approved laboratory SOP referenced</label>
+          <label><input type="checkbox" name="rawChecked"> Raw observations recorded</label>
+          <label><input type="checkbox" name="controlsChecked"> Control records documented</label>
+          <label><input type="checkbox" name="reviewChecked"> Results independently reviewed</label>
+        </div>
+        <div class="fields review-fields">
+          <label>Reviewed by<input id="reviewer" name="reviewer" placeholder="Name or initials"></label>
+          <label>Review date<input id="reviewDate" name="reviewDate" type="date"></label>
+          <label class="wide">Review comments<textarea id="reviewNotes" name="reviewNotes" rows="3" placeholder="Comments or follow-up documentation"></textarea></label>
+        </div>
+      </section>
+    </form>
+    <aside aria-label="Record actions and references">
+      <section class="panel side-panel">
+        <h2>Record actions</h2>
+        <label for="record-select">Saved records</label>
+        <select id="record-select"><option value="">Current record</option></select>
+        <button id="new-record" class="button secondary" type="button">+ New record</button>
+        <div class="rule"></div>
+        <button id="export-current" class="button primary" type="button">Export current record · CSV</button>
+        <button id="export-all" class="button secondary" type="button">Export all records · CSV</button>
+        <button id="print-record" class="button secondary" type="button">Print / save as PDF</button>
+        <div class="rule"></div>
+        <button id="delete-record" class="button danger" type="button">Delete current record</button>
+        <p class="small">Records are saved in this browser only. Export a copy for archiving before clearing site data or changing devices.</p>
+      </section>
+      <section class="panel side-panel">
+        <h2>Method reference</h2>
+        <p>Reed–Muench method, <em>Virologica Sinica</em>.</p>
+        <a class="reference" href="https://www.virosin.org/tcid50/TCID50.html#Reed-Muench-method" target="_blank" rel="noopener noreferrer">Open original reference calculator ↗</a>
+        <p class="small">This worksheet is for documentation only. It does not carry out calculations or prescribe experimental conditions.</p>
+      </section>
+    </aside>
+  </div>
+  <article id="print-report" class="print-only" aria-label="Printable experiment record"></article>
+  <footer>Laboratory record worksheet · No data is transmitted by this worksheet.</footer>
+</main>
+</body>
+</html>
