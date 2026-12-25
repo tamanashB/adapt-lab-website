@@ -66,4 +66,6 @@ Graduate school and postdoctoral training can be stressful, and you don’t have
 ### Resources for the Lab
 
 - [TCID50 calculator](https://tamanashB.github.io/adapt-lab-website/protocols/tcid50/)
+- [qPCR_∆∆Ct](https://tamanashB.github.io/adapt-lab-website/protocols/qpcr/)
 - [Floreada.io](https://floreada.io/analysis)
+  
