@@ -1,5 +1,5 @@
 ---
-title: "Our Team"
+title: ""
 hideMeta: true
 ShowPostNavLinks: false
 ShowToc: false
