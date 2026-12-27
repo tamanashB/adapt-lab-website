@@ -1,0 +1,72 @@
+{{- $team := .Page.Site.Data.team -}}
+<div class="adapt-team-directory" id="our-team">
+  {{ with $team.principal_investigator }}
+  <section class="at-section" aria-labelledby="principal-investigator">
+    <h2 id="principal-investigator">Principal Investigator</h2>
+    {{ partial "adapt-team-person.html" (dict "person" . "variant" "featured") }}
+  </section>
+  {{ end }}
+
+  {{- $hasMembers := false -}}
+  {{- range $team.member_groups -}}
+    {{- if .members -}}{{- $hasMembers = true -}}{{- end -}}
+  {{- end -}}
+  {{ if $hasMembers }}
+  <section class="at-section" aria-labelledby="lab-members">
+    <h2 id="lab-members">Lab Members</h2>
+    {{ range $team.member_groups }}
+      {{ if .members }}
+        <div class="at-group">
+          <h3>{{ .title }}</h3>
+          <div class="at-grid">
+            {{ range .members }}
+              {{ partial "adapt-team-person.html" (dict "person" . "variant" "member" "under_group" true) }}
+            {{ end }}
+          </div>
+        </div>
+      {{ end }}
+    {{ end }}
+  </section>
+  {{ end }}
+
+  {{ with $team.honorary_members }}
+  <section class="at-section" aria-labelledby="honorary-member">
+    <h2 id="honorary-member">{{ if eq (len .) 1 }}Honorary Member{{ else }}Honorary Members{{ end }}</h2>
+    <div class="at-honorary-list">
+      {{ range . }}
+        {{ partial "adapt-team-person.html" (dict "person" . "variant" "honorary") }}
+      {{ end }}
+    </div>
+  </section>
+  {{ end }}
+
+  {{ with $team.alumni }}
+  <section class="at-section" aria-labelledby="alumni">
+    <h2 id="alumni">Alumni</h2>
+    <div class="at-grid">
+      {{ range . }}
+        {{ partial "adapt-team-person.html" (dict "person" . "variant" "member") }}
+      {{ end }}
+    </div>
+  </section>
+  {{ end }}
+
+  {{ with $team.recruitment }}
+  <section class="at-section at-recruitment" aria-labelledby="join-us">
+    <h2 id="join-us">Join Us</h2>
+    {{ with .intro }}<p class="at-intro">{{ . }}</p>{{ end }}
+    {{ $contact := .contact }}
+    <div class="at-grid at-opportunities">
+      {{ range .opportunities }}
+      <article class="at-opportunity">
+        <h3 id="{{ .id }}">{{ .title }}</h3>
+        <div class="at-copy">{{ .body | markdownify }}</div>
+        {{ if and $contact .action }}
+          <a class="at-action" href="{{ $contact }}">{{ .action }} <span aria-hidden="true">→</span></a>
+        {{ end }}
+      </article>
+      {{ end }}
+    </div>
+  </section>
+  {{ end }}
+</div>
