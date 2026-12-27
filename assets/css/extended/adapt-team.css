@@ -278,3 +278,24 @@ main.main:has(.adapt-team-directory) .post-title {
     padding: 1.25rem;
   }
 }
+/* Borderless profile cards */
+.adapt-team-directory .at-person {
+  border: none;
+  background: transparent;
+  border-radius: 12px;
+  transition: background-color 0.2s ease;
+}
+
+/* Highlight on hover or keyboard focus */
+.adapt-team-directory .at-person:hover,
+.adapt-team-directory .at-person:focus-within {
+  background-color: #f2f4f6;
+}
+
+/* Dark mode compatibility */
+:is(.dark, [data-theme="dark"])
+.adapt-team-directory .at-person:hover,
+:is(.dark, [data-theme="dark"])
+.adapt-team-directory .at-person:focus-within {
+  background-color: #292c30;
+}
