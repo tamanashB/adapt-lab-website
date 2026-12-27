@@ -236,3 +236,45 @@ main.main:has(.adapt-team-directory) .post-title {
   .adapt-team-directory .at-person--honorary { grid-template-columns: minmax(0, 1fr); }
   .adapt-team-directory .at-person--honorary .at-portrait { max-width: 150px; }
 }
+/* Uniform profile card dimensions */
+.adapt-team-directory .at-person--featured,
+.adapt-team-directory .at-person--honorary {
+  width: 100%;
+  max-width: none;
+  display: grid;
+  grid-template-columns: 250px minmax(0, 1fr);
+  gap: 1.5rem;
+  padding: 1.5rem;
+  align-items: start;
+}
+
+.adapt-team-directory .at-person--featured .at-portrait,
+.adapt-team-directory .at-person--honorary .at-portrait {
+  width: 100%;
+  max-width: 250px;
+  aspect-ratio: 1 / 1;
+}
+
+/* Consistent name sizes */
+.adapt-team-directory .at-person--featured h3,
+.adapt-team-directory .at-person--honorary h3 {
+  font-size: 1.5rem;
+}
+
+/* Equal-height cards for future lab members */
+.adapt-team-directory .at-grid {
+  grid-auto-rows: 1fr;
+}
+
+.adapt-team-directory .at-person--member {
+  height: 100%;
+}
+
+/* Responsive layout */
+@media (max-width: 768px) {
+  .adapt-team-directory .at-person--featured,
+  .adapt-team-directory .at-person--honorary {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 1.25rem;
+  }
+}
