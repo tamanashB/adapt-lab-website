@@ -121,7 +121,11 @@ main.main:has(.adapt-team-directory) .post-title {
   font-weight: 400;
   font-size: .98rem;
 }
-.adapt-team-directory p { text-align: left; hyphens: none; }
+.adapt-team-directory p,
+.adapt-team-directory .at-copy {
+  text-align: justify;
+  hyphens: auto;
+}
 .adapt-team-directory .at-research { margin: .5rem 0; }
 .adapt-team-directory a {
   color: var(--at-accent);
