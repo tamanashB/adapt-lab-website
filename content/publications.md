@@ -1,5 +1,5 @@
 ---
-title: Publications
+title: 
 layout: publications-search
 ---
 
