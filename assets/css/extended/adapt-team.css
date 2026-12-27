@@ -1,0 +1,238 @@
+/* ADAPT Team directory. All selectors are scoped to this page. */
+main.main:has(.adapt-team-directory) {
+  max-width: min(1100px, 100%);
+}
+
+.adapt-team-directory {
+  --at-ink: var(--primary, #111);
+  --at-muted: var(--secondary, #646464);
+  --at-paper: var(--entry, #fff);
+  --at-line: var(--border, #d2d2d2);
+  --at-accent: #0066cc; /* Existing Team page link color */
+  color: var(--at-ink);
+  font-size: 1rem;
+  line-height: 1.65;
+  font-weight: 400;
+  overflow-wrap: anywhere;
+}
+
+/* PaperMod versions use either .dark or data-theme="dark". The existing
+   site sets white main/body backgrounds; this adjusts the Team main only. */
+:is(.dark, [data-theme="dark"]) main.main:has(.adapt-team-directory),
+main.main.dark:has(.adapt-team-directory),
+main.main[data-theme="dark"]:has(.adapt-team-directory) {
+  background-color: #1d1e20 !important;
+  color: #e7e7e7;
+}
+:is(.dark, [data-theme="dark"]) .adapt-team-directory {
+  --at-ink: #e7e7e7;
+  --at-muted: #b7bac0;
+  --at-paper: #292a2d;
+  --at-line: #494b50;
+  --at-accent: #8abfff;
+}
+main.main:has(.adapt-team-directory) .post-title {
+  color: inherit;
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  margin-bottom: 0.25rem;
+}
+.adapt-team-directory *,
+.adapt-team-directory *::before,
+.adapt-team-directory *::after { box-sizing: border-box; }
+
+.adapt-team-directory .at-section {
+  padding: 1.8rem 0;
+  border-bottom: 1px solid var(--at-line);
+}
+.adapt-team-directory .at-section:first-child { padding-top: 0; }
+.adapt-team-directory .at-section:last-child { border-bottom: 0; padding-bottom: 0; }
+.adapt-team-directory .at-section > h2 {
+  margin: 0 0 1.1rem;
+  color: var(--at-ink);
+  font-size: clamp(1.2rem, 2.1vw, 1.5rem);
+}
+.adapt-team-directory .at-group + .at-group { margin-top: 1.8rem; }
+.adapt-team-directory .at-group > h3 {
+  margin: 0 0 .85rem;
+  color: var(--at-ink);
+  font-size: 1.12rem;
+}
+.adapt-team-directory .at-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.2rem;
+  align-items: stretch;
+}
+.adapt-team-directory .at-person {
+  min-width: 0;
+  border: 1px solid var(--at-line);
+  border-radius: 12px;
+  background: var(--at-paper);
+  padding: 1.25rem;
+}
+.adapt-team-directory .at-person--featured {
+  display: grid;
+  grid-template-columns: minmax(0, 250px) minmax(0, 1fr);
+  gap: clamp(1.25rem, 3vw, 2.4rem);
+  align-items: start;
+  padding: clamp(1rem, 3vw, 1.8rem);
+}
+.adapt-team-directory .at-portrait {
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: 8px;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  background: var(--at-line);
+}
+.adapt-team-directory .at-portrait img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+}
+.adapt-team-directory .at-initial {
+  font-size: 3rem;
+  color: var(--at-muted);
+  font-weight: 600;
+}
+.adapt-team-directory .at-person--member .at-portrait {
+  max-width: 250px;
+  margin: 0 auto 1rem;
+}
+.adapt-team-directory .at-person--member .at-person-text { min-width: 0; }
+.adapt-team-directory .at-person h3,
+.adapt-team-directory .at-person h4 {
+  margin: 0 0 .25rem;
+  line-height: 1.25;
+  color: var(--at-ink);
+  font-size: 1.2rem;
+}
+.adapt-team-directory .at-person--featured h3 {
+  font-size: clamp(1.4rem, 3vw, 1.85rem);
+}
+.adapt-team-directory .at-role {
+  margin: 0 0 .7rem;
+  color: var(--at-muted);
+  font-weight: 400;
+  font-size: .98rem;
+}
+.adapt-team-directory p { text-align: left; hyphens: none; }
+.adapt-team-directory .at-research { margin: .5rem 0; }
+.adapt-team-directory a {
+  color: var(--at-accent);
+  box-shadow: none;
+  text-decoration: underline;
+  text-underline-offset: .18em;
+  font-weight: 400;
+}
+.adapt-team-directory a:hover { text-decoration-thickness: 2px; }
+.adapt-team-directory .at-links {
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+  padding: 0;
+  margin: .65rem 0 1rem;
+  gap: .4rem .65rem;
+}
+.adapt-team-directory .at-links li { margin: 0; }
+.adapt-team-directory .at-links a {
+  display: inline-block;
+  padding: .3rem .6rem;
+  border: 1px solid var(--at-line);
+  border-radius: 5px;
+  font-size: .88rem;
+  line-height: 1.5;
+  text-decoration: none;
+}
+.adapt-team-directory .at-links a:hover { border-color: var(--at-accent); text-decoration: underline; }
+.adapt-team-directory .at-bio {
+  margin: .75rem 0 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+.adapt-team-directory .at-bio summary {
+  color: var(--at-accent);
+  font-weight: 400;
+  cursor: pointer;
+  padding: .4rem 0;
+  margin: 0;
+  font-size: .94rem;
+  background: transparent;
+}
+.adapt-team-directory .at-bio summary:hover { color: var(--at-accent); text-decoration: underline; }
+.adapt-team-directory .at-bio[open] summary { margin-bottom: .45rem; }
+.adapt-team-directory .at-copy {
+  font-size: .95rem;
+  line-height: 1.7;
+  font-weight: 400;
+}
+.adapt-team-directory .at-copy p { margin: 0 0 .8rem; font-weight: inherit; }
+.adapt-team-directory .at-copy p:last-child { margin-bottom: 0; }
+.adapt-team-directory .at-honorary-list { display: grid; gap: 1rem; }
+.adapt-team-directory .at-person--honorary {
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr);
+  align-items: start;
+  gap: 1.25rem;
+  max-width: 700px;
+}
+.adapt-team-directory .at-intro { max-width: 85ch; margin: 0 0 1.15rem; font-weight: 400; }
+.adapt-team-directory .at-opportunity {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  gap: .9rem;
+  padding: 1.1rem;
+  border: 1px solid var(--at-line);
+  border-top: 3px solid var(--at-accent);
+  border-radius: 8px;
+  background: var(--at-paper);
+}
+.adapt-team-directory .at-opportunity h3 {
+  margin: 0;
+  color: var(--at-ink);
+  line-height: 1.35;
+  font-size: 1.12rem;
+}
+.adapt-team-directory .at-action {
+  margin-top: auto;
+  padding-top: .75rem;
+  border-top: 1px solid var(--at-line);
+  font-size: .9rem;
+  font-weight: 600;
+}
+.adapt-team-directory :is(a, summary):focus-visible {
+  outline: 2px solid var(--at-accent);
+  outline-offset: 4px;
+  border-radius: 3px;
+}
+.adapt-team-directory .at-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+@media (max-width: 900px) {
+  .adapt-team-directory .at-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .adapt-team-directory .at-person--featured { grid-template-columns: minmax(0, 210px) minmax(0, 1fr); }
+}
+@media (max-width: 600px) {
+  .adapt-team-directory .at-grid,
+  .adapt-team-directory .at-person--featured { grid-template-columns: minmax(0, 1fr); }
+  .adapt-team-directory .at-person--featured .at-portrait { max-width: 250px; }
+  .adapt-team-directory .at-person--honorary { grid-template-columns: 100px minmax(0, 1fr); gap: .8rem; }
+  .adapt-team-directory .at-person,
+  .adapt-team-directory .at-opportunity { padding: 1rem; }
+}
+@media (max-width: 360px) {
+  .adapt-team-directory .at-person--honorary { grid-template-columns: minmax(0, 1fr); }
+  .adapt-team-directory .at-person--honorary .at-portrait { max-width: 150px; }
+}
