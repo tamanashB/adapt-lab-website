@@ -299,3 +299,22 @@ main.main:has(.adapt-team-directory) .post-title {
 .adapt-team-directory .at-person:focus-within {
   background-color: #292c30;
 }
+/* Borderless professional and social media links */
+.adapt-team-directory .at-links a {
+  border: none;
+  border-radius: 0;
+  background: transparent;
+  padding: 0;
+  box-shadow: none;
+  text-decoration: none;
+}
+
+/* Underline on hover */
+.adapt-team-directory .at-links a:hover {
+  text-decoration: underline;
+}
+
+/* Spacing between links */
+.adapt-team-directory .at-links {
+  gap: 0.5rem 1rem;
+}
