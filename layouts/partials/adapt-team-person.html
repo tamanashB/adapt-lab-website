@@ -1,0 +1,31 @@
+{{- $p := .person -}}
+{{- $variant := .variant -}}
+<article class="at-person at-person--{{ $variant }}">
+  <div class="at-portrait">
+    {{ with $p.image }}
+      <img src="{{ . | relURL }}" alt="{{ $p.name }}" width="250" height="250" {{ if ne $variant "featured" }}loading="lazy"{{ end }} decoding="async" style="object-position: {{ $p.image_position | default "center" }};">
+    {{ else }}
+      <span class="at-initial" aria-hidden="true">{{ substr $p.name 0 1 }}</span>
+    {{ end }}
+  </div>
+  <div class="at-person-text">
+    {{ if .under_group }}
+      <h4>{{ $p.name }}</h4>
+    {{ else }}
+      <h3>{{ $p.name }}</h3>
+    {{ end }}
+    {{ with $p.role }}<p class="at-role">{{ . }}</p>{{ end }}
+    {{ with $p.research }}<p class="at-research">{{ . }}</p>{{ end }}
+    {{ with $p.links }}
+    <ul class="at-links" aria-label="Professional links">
+      {{ range . }}<li><a href="{{ .url }}">{{ .label }}</a></li>{{ end }}
+    </ul>
+    {{ end }}
+    {{ with $p.bio }}
+      <details class="at-bio" {{ if eq $variant "featured" }}open{{ end }}>
+        <summary>Read bio<span class="at-sr-only">: {{ $p.name }}</span></summary>
+        <div class="at-copy">{{ . | markdownify }}</div>
+      </details>
+    {{ end }}
+  </div>
+</article>
