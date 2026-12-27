@@ -1,4 +1,4 @@
-{{- $team := .Page.Site.Data.team -}}
+{{- $team := hugo.Data.team -}}
 <div class="adapt-team-directory" id="our-team">
   {{ with $team.principal_investigator }}
   <section class="at-section" aria-labelledby="principal-investigator">
