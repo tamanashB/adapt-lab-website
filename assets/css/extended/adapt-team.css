@@ -1,7 +1,4 @@
 /* ADAPT Team directory. All selectors are scoped to this page. */
-main.main:has(.adapt-team-directory) {
-  max-width: min(1100px, 100%);
-}
 
 .adapt-team-directory {
   --at-ink: var(--primary, #111);
