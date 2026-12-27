@@ -1,0 +1,65 @@
+# Image paths are relative to static/ (no leading slash).
+# The original photographs remain in static/images/.
+principal_investigator:
+  name: Tamanash Bhattacharya
+  role: Assistant Professor
+  image: images/bhattacharya.png
+  image_position: center
+  links:
+    - label: Email
+      url: mailto:tamanash@wustl.edu
+    - label: Google Scholar
+      url: https://scholar.google.com/citations?user=cMWTTUkAAAAJ&hl=en
+    - label: GitHub
+      url: https://github.com/tamanashB
+    - label: Bluesky
+      url: https://bsky.app/profile/tamanash.bsky.app
+  bio: |
+    Born and raised in Calcutta, Tamanash attended graduate school at Indiana University (Hoo Hoo Hoo Hoosiers!) in the labs of **Richard Hardy** and **Irene Newton**, where he studied how the bacterial endosymbiont *Wolbachia pipientis*—a staple member of arthropod microbiota—protects insects against RNA viruses.
+
+    He later moved to Seattle to join **Harmit Malik's** lab at Fred Hutch, where he explored a fundamental question: How do viruses maintain transmission across host species that diverged 700 million years ago? Tamanash discovered viral strategies for overcoming temperature- and innate immunity-driven constraints. He hopes to uncover universal principles and molecular "rules" of multi-host adaptation.
+
+    Outside the lab, Tamanash enjoys spicy Szechuan Chinese cuisine, tales of cosmic horror, and spending cherished time with family and friends.
+
+# Add people to any members list. Empty categories are not rendered.
+member_groups:
+  - title: Postdoctoral Researchers
+    members: []
+  - title: Graduate Students
+    members: []
+  - title: Research Staff
+    members: []
+  - title: Undergraduate Researchers
+    members: []
+
+honorary_members:
+  - name: Suzie C
+    role: Emotional Support Agent
+    image: images/suzie.png
+    image_position: center
+    bio: Born and raised in South Dakota, Suzie is particularly fond of bananas, watermelons, and snuggles.
+
+# Former members use the same fields as current members.
+alumni: []
+
+recruitment:
+  intro: We are excited to build a team of curious, motivated scientists who want to ask overarching questions about arbovirus evolution and host-pathogen interactions. We are actively looking for enthusiastic people to join us at all career stages.
+  contact: mailto:tamanash@wustl.edu
+  opportunities:
+    - title: Prospective Postdoctoral Researchers
+      id: prospective-postdoctoral-researchers
+      body: |
+        We'd love to hear from highly motivated individuals interested in exploring the biology of viral host adaptation through computational biology, functional genomics, and proteomics. Please email us your CV, a brief note about what draws you to the lab, and what you hope to accomplish during your postdoc.
+      action: Email about postdoctoral opportunities
+    - title: Prospective Graduate Students
+      id: prospective-graduate-students
+      body: |
+        If you're interested in joining the lab as a Ph.D. student, we'd be delighted to hear from you—whether before or after you apply to the [Division of Biology & Biomedical Sciences Graduate Program at Washington University in St. Louis](https://dbbs.wustl.edu). Please email us your CV, along with a brief description of your research interests and what excites you about our work.
+      action: Email about graduate opportunities
+    - title: Undergraduate Researchers and Research Technicians
+      id: undergraduate-researchers-and-research-technicians
+      body: |
+        We welcome inquiries from motivated undergraduates and post-baccalaureate students who are considering graduate or medical school in the next 1-2 years and are looking for hands-on research experience. Laboratory work can be rewarding, though it does require a meaningful time commitment.
+
+        To make the most of the experience, undergraduates are expected to dedicate at least **10 hours per week** to research. If you have the time and are interested in our work, we'd love to hear from you. Please send us a brief email introducing yourself and sharing what interests you about the lab.
+      action: Email about research opportunities
