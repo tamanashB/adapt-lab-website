@@ -243,7 +243,7 @@ main.main:has(.adapt-team-directory) .post-title {
   width: 100%;
   max-width: none;
   display: grid;
-  grid-template-columns: 250px minmax(0, 1fr);
+  grid-template-columns: 180px minmax(0, 1fr);
   gap: 1.5rem;
   padding: 1.5rem;
   align-items: start;
